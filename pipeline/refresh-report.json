@@ -1,29 +1,53 @@
 {
   "site": "bapm",
-  "run_at": "2026-11-29T03:02:12.866912+00:00",
+  "run_at": "2026-11-30T03:16:52.937233+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 141,
+    "jobicy_status_endpoint": 148,
     "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "group-product-manager-ai-experience-n8n-group-product-manager-ai-experience-germany-117123",
+      "id": "senior-data-product-manager-growth-voodoo-senior-data-product-manager-growth-paris-103784",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "remote-sr-product-manager-m-f-d-roompricegenie-remote-sr-product-manager-43710",
-      "reason": "carried verification older than 0d"
+      "id": "lead-product-manager-ai-m-f-d-autoscout24-lead-product-manager-ai-110183",
+      "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "project-manager-propulsion-stealthrocketrystartup-project-manager-propulsion-germany-43228",
-      "reason": "carried verification older than 0d"
+      "id": "senior-project-manager-m-w-d-saas-healthcare-intus-workforce-senior-project-manager-saas-h",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-m-f-d-statista-project-manager-hamburg-285210",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ki-business-analyst-financial-services-m-w-d-tomoro-gmbh-ki-business-analyst-financial-ser",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "insurance-product-manager-car-lemonade-164429",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "associate-insurance-product-manager-car-lemonade-164438",
+      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
     {
       "id": "ai-project-manager-growth-marketing-docplanner-156552",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "senior-technical-product-manager-ai-compute-platform-nebius-164847",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "forward-deployed-product-manager-ai-agent-emea-cresta-151832",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -36,19 +60,19 @@
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 81,
+  "prev_jobicy_status_checked": 91,
   "counts": {
-    "publishable": 146,
-    "prev": 133,
-    "fresh": 146,
+    "publishable": 153,
+    "prev": 146,
+    "fresh": 153,
     "carried": 0,
-    "archived": 3,
-    "excluded": 3
+    "archived": 7,
+    "excluded": 5
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 162,
-      "fresh_success": 18
+      "eligible": 117,
+      "fresh_success": 21
     }
   },
   "publication_gate": {
@@ -65,8 +89,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 356,
-      "arbeitnow": 883
+      "jobicy": 360,
+      "arbeitnow": 892
     }
   },
   "build_sha256_16": null,
@@ -75,7 +99,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 36,
+    "eligible": 38,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
