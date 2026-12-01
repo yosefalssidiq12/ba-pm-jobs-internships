@@ -1,47 +1,39 @@
 {
   "site": "bapm",
-  "run_at": "2026-11-30T03:16:52.937233+00:00",
+  "run_at": "2026-12-01T04:17:27.160785+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 148,
-    "bounded_content_check": 5
+    "jobicy_status_endpoint": 156,
+    "bounded_content_check": 4
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-data-product-manager-growth-voodoo-senior-data-product-manager-growth-paris-103784",
+      "id": "technical-product-owner-matrix-m-f-d-famedly-gmbh-technical-product-owner-matrix-berlin-12",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "lead-product-manager-ai-m-f-d-autoscout24-lead-product-manager-ai-110183",
+      "id": "product-manager-healthcare-m-w-d-famedly-gmbh-product-manager-healthcare-berlin-225972",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "software-qa-engineer-with-scrum-master-responsibilities-m-f--software-qa-engineer-with-scr",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "space-tech-co-founder-head-of-product-100-remote-m-f-d-ewor-space-tech-co-founder-head-of-",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-project-manager-m-w-d-saas-healthcare-intus-workforce-senior-project-manager-saas-h",
+      "id": "medtech-co-founder-head-of-product-100-remote-m-f-d-ewor-medtech-co-founder-head-of-produc",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "project-manager-m-f-d-statista-project-manager-hamburg-285210",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "ki-business-analyst-financial-services-m-w-d-tomoro-gmbh-ki-business-analyst-financial-ser",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "insurance-product-manager-car-lemonade-164429",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "associate-insurance-product-manager-car-lemonade-164438",
+      "id": "product-owner-payments-and-infrastructure-flex-155771",
       "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
-    {
-      "id": "ai-project-manager-growth-marketing-docplanner-156552",
-      "reason": "relevance_duties_unconfirmed"
-    },
     {
       "id": "senior-technical-product-manager-ai-compute-platform-nebius-164847",
       "reason": "relevance_duties_unconfirmed"
@@ -60,19 +52,19 @@
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 91,
+  "prev_jobicy_status_checked": 93,
   "counts": {
-    "publishable": 153,
-    "prev": 146,
-    "fresh": 153,
+    "publishable": 160,
+    "prev": 153,
+    "fresh": 160,
     "carried": 0,
-    "archived": 7,
-    "excluded": 5
+    "archived": 6,
+    "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 117,
-      "fresh_success": 21
+      "eligible": 136,
+      "fresh_success": 26
     }
   },
   "publication_gate": {
@@ -89,8 +81,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 360,
-      "arbeitnow": 892
+      "jobicy": 372,
+      "arbeitnow": 871
     }
   },
   "build_sha256_16": null,
@@ -99,7 +91,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 38,
+    "eligible": 35,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
