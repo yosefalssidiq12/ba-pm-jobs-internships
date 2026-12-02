@@ -1,39 +1,35 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-01T04:17:27.160785+00:00",
+  "run_at": "2026-12-02T04:32:13.010273+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 156,
-    "bounded_content_check": 4
+    "jobicy_status_endpoint": 168,
+    "bounded_content_check": 3
   },
   "carried": [],
   "archived": [
     {
-      "id": "technical-product-owner-matrix-m-f-d-famedly-gmbh-technical-product-owner-matrix-berlin-12",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "product-manager-healthcare-m-w-d-famedly-gmbh-product-manager-healthcare-berlin-225972",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "software-qa-engineer-with-scrum-master-responsibilities-m-f--software-qa-engineer-with-scr",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "space-tech-co-founder-head-of-product-100-remote-m-f-d-ewor-space-tech-co-founder-head-of-",
+      "id": "product-manager-m-f-d-autoscout24-product-manager-472240",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "medtech-co-founder-head-of-product-100-remote-m-f-d-ewor-medtech-co-founder-head-of-produc",
+      "id": "working-student-product-project-management-all-genders-getol-working-student-product-proje",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "product-owner-payments-and-infrastructure-flex-155771",
-      "reason": "jobicy status endpoint: closed"
+      "id": "product-manager-edge-ai-swarming-m-f-d-quantum-systems-gmbh-product-manager-edge-ai-swarmi",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-discovery-germany-wolt-english-product-manager-discovery-germany-berlin-20",
+      "reason": "absent from fresh fetch and verification stale"
     }
   ],
   "excluded": [
+    {
+      "id": "product-manager-vesta-innovations-inc-165159",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "senior-technical-product-manager-ai-compute-platform-nebius-164847",
       "reason": "relevance_duties_unconfirmed"
@@ -45,26 +41,22 @@
     {
       "id": "principal-product-manager-brightwheel-164484",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "senior-product-manager-thinkific-157007",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 93,
+  "prev_jobicy_status_checked": 112,
   "counts": {
-    "publishable": 160,
-    "prev": 153,
-    "fresh": 160,
+    "publishable": 171,
+    "prev": 160,
+    "fresh": 171,
     "carried": 0,
-    "archived": 6,
+    "archived": 4,
     "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 136,
-      "fresh_success": 26
+      "eligible": 163,
+      "fresh_success": 29
     }
   },
   "publication_gate": {
@@ -81,8 +73,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 372,
-      "arbeitnow": 871
+      "jobicy": 375,
+      "arbeitnow": 767
     }
   },
   "build_sha256_16": null,
@@ -91,7 +83,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 35,
+    "eligible": 36,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
