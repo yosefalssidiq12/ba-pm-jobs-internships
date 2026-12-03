@@ -1,31 +1,51 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-02T04:32:13.010273+00:00",
+  "run_at": "2026-12-03T04:36:55.282019+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 168,
-    "bounded_content_check": 3
+    "jobicy_status_endpoint": 175,
+    "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "product-manager-m-f-d-autoscout24-product-manager-472240",
+      "id": "senior-project-manager-m-f-d-converged-security-access-contr-senior-project-manager-conver",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "working-student-product-project-management-all-genders-getol-working-student-product-proje",
+      "id": "product-manager-m-w-d-geno-broker-gmbh-product-manager-frankfurt-am-main-69960",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "product-manager-edge-ai-swarming-m-f-d-quantum-systems-gmbh-product-manager-edge-ai-swarmi",
+      "id": "associate-product-manager-delivery-m-f-d-future-demand-associate-product-manager-delivery-",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "product-manager-discovery-germany-wolt-english-product-manager-discovery-germany-berlin-20",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "1201-program-manager-gofasti-164340",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "software-engineering-program-manager-edb-163618",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "principal-product-manager-network-economics-betterhelp-163201",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "senior-localization-project-manager-welo-global-163045",
+      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
+    {
+      "id": "principal-product-manager-education-brightwheel-165390",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-product-manager-monetization-and-pricing-headway-co-158267",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "product-manager-vesta-innovations-inc-165159",
       "reason": "relevance_duties_unconfirmed"
@@ -37,26 +57,22 @@
     {
       "id": "forward-deployed-product-manager-ai-agent-emea-cresta-151832",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "principal-product-manager-brightwheel-164484",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 112,
+  "prev_jobicy_status_checked": 123,
   "counts": {
-    "publishable": 171,
-    "prev": 160,
-    "fresh": 171,
+    "publishable": 180,
+    "prev": 171,
+    "fresh": 180,
     "carried": 0,
-    "archived": 4,
-    "excluded": 4
+    "archived": 7,
+    "excluded": 5
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 163,
-      "fresh_success": 29
+      "eligible": 149,
+      "fresh_success": 20
     }
   },
   "publication_gate": {
@@ -73,8 +89,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 375,
-      "arbeitnow": 767
+      "jobicy": 392,
+      "arbeitnow": 760
     }
   },
   "build_sha256_16": null,
@@ -83,7 +99,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 36,
+    "eligible": 39,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
