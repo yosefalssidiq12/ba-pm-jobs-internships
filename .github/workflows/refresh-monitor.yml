@@ -1,0 +1,75 @@
+name: refresh-monitor
+# Replaces the n8n "Career Jobs Refresh Monitor" (log-only). Once a day, after the
+# 02:17 UTC refresh runs, check that each of the three Career sites had a successful
+# scheduled `refresh` run on main today (UTC) and log a per-site verdict.
+# Read-only: it only reads public workflow-run data, writes nothing, sends nothing,
+# and never fails the job (log only, same as the n8n version).
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: '30 5 * * *'   # 07:30 Africa/Cairo; refresh cron (02:17 UTC) can start ~1.5h late
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check today's scheduled refresh runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: yosefalssidiq12
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, urllib.error, datetime
+          owner = os.environ["OWNER"]
+          repos = ["ba-pm-jobs-internships", "ai-automation-jobs-internships", "marketing-jobs-internships"]
+          today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+          results, ok = [], True
+          for repo in repos:
+              url = (f"https://api.github.com/repos/{owner}/{repo}/actions/workflows/refresh.yml/runs"
+                     f"?branch=main&event=schedule&created={today}&per_page=30")
+              req = urllib.request.Request(url, headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Accept": "application/vnd.github+json",
+                  "User-Agent": "career-refresh-monitor"})
+              try:
+                  body = json.load(urllib.request.urlopen(req, timeout=30))
+              except urllib.error.HTTPError as e:
+                  body = {"message": f"HTTP {e.code}"}
+              except Exception as e:
+                  body = {"message": str(e)}
+              runs = body.get("workflow_runs")
+              if not isinstance(runs, list):
+                  results.append({"repo": repo, "verdict": "source_error", "detail": body.get("message")})
+                  ok = False
+                  continue
+              sched = [r for r in runs if r.get("head_branch") == "main" and r.get("event") == "schedule"
+                       and str(r.get("created_at", ""))[:10] == today]
+              good = next((r for r in sched if r.get("status") == "completed" and r.get("conclusion") == "success"), None)
+              total = body.get("total_count", len(runs))
+              if good:
+                  verdict = "ok"
+              elif total > len(runs):
+                  verdict = "incomplete_coverage"
+              else:
+                  verdict = "refresh_not_green"
+              if not good:
+                  ok = False
+              latest = sched[0] if sched else None
+              results.append({"repo": repo, "verdict": verdict, "scheduled_runs_today": len(sched),
+                              "latest": ({"status": latest["status"], "conclusion": latest["conclusion"],
+                                          "created_at": latest["created_at"], "url": latest["html_url"]} if latest else None)})
+          summary = {"date_utc": today, "ok": ok, "results": results}
+          print(json.dumps(summary, indent=2))
+          for r in results:
+              if r["verdict"] != "ok":
+                  print(f"::warning::{r['repo']}: {r['verdict']}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(f"### Career refresh monitor {today} (UTC): {'ALL GREEN' if ok else 'NOT ALL GREEN'}\n\n")
+              for r in results:
+                  f.write(f"- {r['repo']}: {r['verdict']}\n")
+          PY
