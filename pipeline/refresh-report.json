@@ -1,67 +1,35 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-05T03:15:19.061133+00:00",
+  "run_at": "2026-12-06T03:04:50.325958+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 191,
-    "bounded_content_check": 5
+    "jobicy_status_endpoint": 201,
+    "bounded_content_check": 2
   },
   "carried": [],
   "archived": [
     {
-      "id": "ai-product-manager-d-f-m-people-intelligence-apps-taxfix-ai-product-manager-people-intelli",
+      "id": "product-manager-deployment-mistral-ai-product-manager-deployment-paris-283932",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "product-manager-ii-real-user-monitoring-datadog-product-manager-ii-real-user-monitoring-pa",
+      "id": "adoption-program-manager-mistral-ai-adoption-program-manager-paris-414766",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "group-digital-product-manager-corpops-people-f-m-d-junior-da-group-digital-product-manager",
+      "id": "senior-product-manager-develocity-senior-product-manager-germany-497933",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-digital-product-designer-in-store-checkout-f-m-d-deca-senior-digital-product-design",
+      "id": "product-owner-planification-et-r-f-rentiels-ppnr-h-f-agence--product-owner-planification-e",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-ux-ui-designer-all-your-bi-senior-ux-ui-designer-berlin-246451",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-product-manager-h-f-capco-senior-product-manager-h-f-19905",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "product-manager-ai-stockbroking-bjak-product-manager-ai-stockbroking-germany-30968",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "hyrox-nutrition-product-manager-d-f-m-hyrox-world-gmbh-hyrox-nutrition-product-manager-ham",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "business-development-project-manager-circular-economy-soluti-business-development-project-",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-product-manager-heart-health-ura-158400",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "product-manager-thumbtack-157803",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "staff-product-manager-enterprise-products-headway-co-157463",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "senior-product-manager-rithum-157374",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "senior-technical-project-manager-data-center-network-deliver-156340",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "senior-product-manager-peerspace-155597",
+      "id": "senior-project-manager-professional-services-zscaler-163439",
       "reason": "jobicy status endpoint: closed"
     }
   ],
@@ -83,28 +51,28 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-technical-product-manager-ai-compute-platform-nebius-164847",
+      "id": "senior-product-designer-ai-agents-assistants-dashlane-senior-product-designer-ai-agents-as",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-product-manager-technical-m-f-d-affinidi-senior-product-manager-technical-berlin-44",
+      "id": "senior-product-designer-dashlane-senior-product-designer-paris-267398",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 134,
+  "prev_jobicy_status_checked": 139,
   "counts": {
-    "publishable": 196,
+    "publishable": 203,
     "prev": 196,
-    "fresh": 196,
+    "fresh": 203,
     "carried": 0,
-    "archived": 14,
+    "archived": 6,
     "excluded": 6
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 135,
-      "fresh_success": 25
+      "eligible": 156,
+      "fresh_success": 18
     }
   },
   "publication_gate": {
@@ -121,8 +89,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 400,
-      "arbeitnow": 879
+      "jobicy": 397,
+      "arbeitnow": 881
     }
   },
   "build_sha256_16": null,
@@ -131,7 +99,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 38,
+    "eligible": 36,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
