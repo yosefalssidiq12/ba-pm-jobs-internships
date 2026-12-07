@@ -1,36 +1,20 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-06T03:04:50.325958+00:00",
+  "run_at": "2026-12-07T03:14:06.904877+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 201,
+    "jobicy_status_endpoint": 213,
     "bounded_content_check": 2
   },
   "carried": [],
   "archived": [
     {
-      "id": "product-manager-deployment-mistral-ai-product-manager-deployment-paris-283932",
+      "id": "junior-product-manager-apprenticeship-f-m-d-decathlontechnol-junior-product-manager-appren",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "adoption-program-manager-mistral-ai-adoption-program-manager-paris-414766",
+      "id": "senior-venture-lead-product-strategy-almedia-senior-venture-lead-product-strategy-berlin-8",
       "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "senior-product-manager-develocity-senior-product-manager-germany-497933",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "product-owner-planification-et-r-f-rentiels-ppnr-h-f-agence--product-owner-planification-e",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "senior-product-manager-h-f-capco-senior-product-manager-h-f-19905",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "senior-project-manager-professional-services-zscaler-163439",
-      "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
@@ -47,10 +31,6 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "product-manager-vesta-innovations-inc-165159",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
       "id": "senior-product-designer-ai-agents-assistants-dashlane-senior-product-designer-ai-agents-as",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -60,19 +40,19 @@
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 139,
+  "prev_jobicy_status_checked": 147,
   "counts": {
-    "publishable": 203,
-    "prev": 196,
-    "fresh": 203,
+    "publishable": 215,
+    "prev": 203,
+    "fresh": 215,
     "carried": 0,
-    "archived": 6,
-    "excluded": 6
+    "archived": 2,
+    "excluded": 5
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 156,
-      "fresh_success": 18
+      "eligible": 146,
+      "fresh_success": 16
     }
   },
   "publication_gate": {
@@ -89,8 +69,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 397,
-      "arbeitnow": 881
+      "jobicy": 398,
+      "arbeitnow": 737
     }
   },
   "build_sha256_16": null,
@@ -99,7 +79,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 36,
+    "eligible": 38,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
