@@ -1,53 +1,73 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-08T03:14:13.352271+00:00",
+  "run_at": "2026-12-09T03:32:30.573599+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 219,
-    "bounded_content_check": 4
+    "jobicy_status_endpoint": 228,
+    "bounded_content_check": 8
   },
   "carried": [],
   "archived": [
     {
-      "id": "staff-product-manager-measurement-reporting-vibe-staff-product-manager-measurement-reporti",
+      "id": "founding-product-manager-techbiz-global-gmbh-founding-product-manager-berlin-257982",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-project-manager-automotive-f-m-x-auto1group-senior-project-manager-automotive-hq-be",
+      "id": "senior-real-estate-construction-project-manager-germany-m-f--senior-real-estate-constructi",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "project-manager-echodyne-156677",
+      "id": "senior-product-owner-full-time-m-w-d-conroo-gmbh-senior-product-manager-full-time-munich-3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-tacto-product-manager-munich-448603",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "associate-project-manager-market-access-marketing-precision--165146",
+      "reason": "jobicy status endpoint: closed"
+    },
+    {
+      "id": "senior-product-manager-content-management-vtex-163840",
       "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
     {
+      "id": "product-manager-numa-168094",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-product-manager-product-led-growth-deepgram-159513",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-product-manager-agentic-experiences-former-engineer-de-159511",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "principal-product-manager-ai-workflows-mural-158756",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "principal-product-manager-education-brightwheel-165390",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "technical-product-owner-integrations-m-f-d-superchat-technical-product-owner-integrations-",
+      "id": "senior-project-manager-m-w-d-mit-schwerpunkt-microsoft-dynam-senior-project-manager-mit-sc",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 153,
+  "prev_jobicy_status_checked": 170,
   "counts": {
-    "publishable": 223,
-    "prev": 215,
-    "fresh": 223,
+    "publishable": 236,
+    "prev": 223,
+    "fresh": 236,
     "carried": 0,
-    "archived": 3,
-    "excluded": 3
+    "archived": 6,
+    "excluded": 5
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 176,
+      "eligible": 166,
       "fresh_success": 26
     }
   },
@@ -65,8 +85,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 398,
-      "arbeitnow": 830
+      "jobicy": 392,
+      "arbeitnow": 835
     }
   },
   "build_sha256_16": null,
@@ -75,7 +95,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 38,
+    "eligible": 36,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
