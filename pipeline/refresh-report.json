@@ -1,83 +1,55 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-10T16:53:25.462297+00:00",
+  "run_at": "2026-12-11T18:13:35.750629+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 238,
-    "bounded_content_check": 6
+    "jobicy_status_endpoint": 243,
+    "bounded_content_check": 3
   },
   "carried": [],
   "archived": [
     {
-      "id": "senior-program-manager-avionics-m-f-d-isaraerospace-senior-program-manager-avionics-parsdo",
+      "id": "associate-principal-product-manager-process-management-celon-associate-principal-product-m",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "technical-project-manager-digital-solutions-m-w-x-labor-agen-technical-project-manager-dig",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "head-of-product-jupus-head-of-product-cologne-488270",
+      "id": "senior-product-designer-rematiq-gmbh-senior-product-designer-berlin-104920",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "technical-program-manager-software-tensordyne-technical-program-manager-software-munich-17",
+      "id": "product-manager-ki-f-r-steuerkanzleien-all-genders-100-homeo-product-manager-ki-fur-steuer",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-product-manager-gn-growth-stage-proptech-fintech-vent-senior-product-manager-gn-at-",
+      "id": "product-manager-f-m-d-de-longhi-group-product-manager-neu-isenburg-229483",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "product-manager-robotics-solutions-m-f-d-agilerobotsse-product-manager-robotics-solutions-",
+      "id": "junior-product-manager-f-m-d-de-longhi-group-junior-product-manager-neu-isenburg-214298",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "product-manager-m-f-d-mobile-humanoid-humanoid-robot-physica-product-manager-mobile-humano",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "product-manager-f-m-d-quantumdiamonds-product-manager-munich-443961",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "head-of-product-atb-above-the-box-all-genders-tonies-head-of-product-atb-above-the-box-all",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-product-manager-analytics-features-revenuecat-154650",
+      "id": "senior-staff-product-manager-device-security-1password-159756",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "senior-product-manager-wheel-167519",
+      "id": "associate-director-strategic-program-management-natera-164377",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "staff-product-manager-fleet-software-chargepoint-154373",
+      "id": "sr-technical-program-manager-edb-163628",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "senior-project-manager-platform-amplify-166460",
+      "id": "product-owner-ai-pod-enumerate-163037",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "senior-product-manager-method-a-globallogic-company-165956",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "principal-product-manager-crown-and-bridge-dandy-158097",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "staff-technical-program-manager-hims-038-hers-157856",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "principal-product-manager-agentic-ai-legion-157606",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "product-manager-new-content-initiatives-and-analysis-alphase-156120",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "technical-product-manager-ai-data-analytics-workwave-155984",
+      "id": "product-owner-revenue-management-fp-a-amplify-162665",
       "reason": "jobicy status endpoint: closed"
     }
   ],
@@ -95,24 +67,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "staff-product-designer-f-m-d-plancraft-remote-staff-product-designer-25737",
+      "id": "ai-project-manager-m-w-d-alphapet-ventures-gmbh-ai-project-manager-munich-143467",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 187,
+  "prev_jobicy_status_checked": 190,
   "counts": {
-    "publishable": 244,
-    "prev": 236,
-    "fresh": 244,
+    "publishable": 246,
+    "prev": 244,
+    "fresh": 246,
     "carried": 0,
-    "archived": 18,
+    "archived": 11,
     "excluded": 4
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 175,
-      "fresh_success": 24
+      "eligible": 154,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -129,8 +101,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 399,
-      "arbeitnow": 878
+      "jobicy": 400,
+      "arbeitnow": 853
     }
   },
   "build_sha256_16": null,
@@ -139,7 +111,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 35,
+    "eligible": 34,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
