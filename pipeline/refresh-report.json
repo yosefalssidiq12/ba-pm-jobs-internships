@@ -1,59 +1,51 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-11T18:13:35.750629+00:00",
+  "run_at": "2026-12-12T16:55:40.772891+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 243,
-    "bounded_content_check": 3
+    "jobicy_status_endpoint": 258,
+    "bounded_content_check": 10
   },
   "carried": [],
   "archived": [
     {
-      "id": "associate-principal-product-manager-process-management-celon-associate-principal-product-m",
+      "id": "head-of-product-grape-health-head-of-product-zurich-101715",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "technical-project-manager-digital-solutions-m-w-x-labor-agen-technical-project-manager-dig",
+      "id": "product-manager-ivu-betriebsplanung-m-w-d-flix-product-manager-ivu-betriebsplanung-berlin-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-program-manager-product-development-vertical-compute-remote-senior-program-manager-",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "senior-product-designer-rematiq-gmbh-senior-product-designer-berlin-104920",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "product-manager-ki-f-r-steuerkanzleien-all-genders-100-homeo-product-manager-ki-fur-steuer",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "product-manager-f-m-d-de-longhi-group-product-manager-neu-isenburg-229483",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "junior-product-manager-f-m-d-de-longhi-group-junior-product-manager-neu-isenburg-214298",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "senior-staff-product-manager-device-security-1password-159756",
+      "id": "senior-insurance-product-manager-property-lemonade-168382",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "associate-director-strategic-program-management-natera-164377",
+      "id": "edi-product-owner-f-m-d-ecosio-167600",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "sr-technical-program-manager-edb-163628",
+      "id": "senior-technical-program-manager-partner-ecosystem-socure-166940",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "product-owner-ai-pod-enumerate-163037",
+      "id": "staff-product-manager-identity-wellhub-165416",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "product-owner-revenue-management-fp-a-amplify-162665",
+      "id": "senior-product-manager-shopping-babylist-165186",
       "reason": "jobicy status endpoint: closed"
     }
   ],
   "excluded": [
+    {
+      "id": "staff-product-manager-ai-applications-deepgram-161391",
+      "reason": "relevance_duties_unconfirmed"
+    },
     {
       "id": "product-manager-numa-168094",
       "reason": "relevance_duties_unconfirmed"
@@ -67,24 +59,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "ai-project-manager-m-w-d-alphapet-ventures-gmbh-ai-project-manager-munich-143467",
+      "id": "stage-project-manager-flexibilit-data-analytics-h-f-octopus--stage-project-manager-flexibi",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 190,
+  "prev_jobicy_status_checked": 194,
   "counts": {
-    "publishable": 246,
-    "prev": 244,
-    "fresh": 246,
+    "publishable": 268,
+    "prev": 246,
+    "fresh": 268,
     "carried": 0,
-    "archived": 11,
-    "excluded": 4
+    "archived": 8,
+    "excluded": 5
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 154,
-      "fresh_success": 23
+      "eligible": 137,
+      "fresh_success": 26
     }
   },
   "publication_gate": {
@@ -101,8 +93,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 400,
-      "arbeitnow": 853
+      "jobicy": 403,
+      "arbeitnow": 867
     }
   },
   "build_sha256_16": null,
