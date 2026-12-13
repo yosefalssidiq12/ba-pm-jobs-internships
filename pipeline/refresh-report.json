@@ -1,43 +1,67 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-12T16:55:40.772891+00:00",
+  "run_at": "2026-12-13T16:00:42.681860+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 258,
-    "bounded_content_check": 10
+    "jobicy_status_endpoint": 262,
+    "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "head-of-product-grape-health-head-of-product-zurich-101715",
+      "id": "technical-product-lead-ai-stockbroking-bjak-technical-product-lead-ai-stockbroking-germany",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "product-manager-ivu-betriebsplanung-m-w-d-flix-product-manager-ivu-betriebsplanung-berlin-",
+      "id": "technical-product-lead-ai-investing-bjak-technical-product-lead-ai-investing-germany-46628",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-program-manager-product-development-vertical-compute-remote-senior-program-manager-",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "technical-product-lead-ai-neobank-bjak-technical-product-lead-ai-neobank-germany-144498",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-insurance-product-manager-property-lemonade-168382",
+      "id": "technical-product-lead-ai-finance-bjak-technical-product-lead-ai-finance-germany-367565",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "technical-product-manager-ai-stockbroking-bjak-technical-product-manager-ai-stockbroking-g",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "technical-product-manager-ai-investing-bjak-technical-product-manager-ai-investing-germany",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "technical-product-manager-ai-neobank-bjak-technical-product-manager-ai-neobank-germany-298",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "technical-product-manager-ai-finance-bjak-technical-product-manager-ai-finance-germany-112",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-product-manager-integration-mirakllabs-senior-product-manager-integration-paris-442",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "founding-product-manager-german-speaking-bowatt-founding-product-manager-german-speaking-m",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "lead-product-management-carrot-154674",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "edi-product-owner-f-m-d-ecosio-167600",
+      "id": "project-manager-superside-157315",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "senior-technical-program-manager-partner-ecosystem-socure-166940",
+      "id": "senior-product-manager-user-acquisition-revenuecat-156992",
       "reason": "jobicy status endpoint: closed"
     },
     {
-      "id": "staff-product-manager-identity-wellhub-165416",
-      "reason": "jobicy status endpoint: closed"
-    },
-    {
-      "id": "senior-product-manager-shopping-babylist-165186",
+      "id": "group-product-manager-data-feeds-yipitdata-156399",
       "reason": "jobicy status endpoint: closed"
     }
   ],
@@ -49,34 +73,22 @@
     {
       "id": "product-manager-numa-168094",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "staff-product-manager-product-led-growth-deepgram-159513",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "staff-product-manager-agentic-experiences-former-engineer-de-159511",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "stage-project-manager-flexibilit-data-analytics-h-f-octopus--stage-project-manager-flexibi",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 194,
+  "prev_jobicy_status_checked": 199,
   "counts": {
-    "publishable": 268,
-    "prev": 246,
-    "fresh": 268,
+    "publishable": 267,
+    "prev": 268,
+    "fresh": 267,
     "carried": 0,
-    "archived": 8,
-    "excluded": 5
+    "archived": 14,
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 137,
-      "fresh_success": 26
+      "eligible": 164,
+      "fresh_success": 21
     }
   },
   "publication_gate": {
@@ -93,8 +105,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 403,
-      "arbeitnow": 867
+      "jobicy": 399,
+      "arbeitnow": 862
     }
   },
   "build_sha256_16": null,
