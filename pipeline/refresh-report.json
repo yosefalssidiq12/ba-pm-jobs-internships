@@ -1,6 +1,6 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-14T19:04:04.642431+00:00",
+  "run_at": "2026-12-14T19:46:27.990245+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 70,
@@ -148,7 +148,7 @@
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 156,
+      "eligible": 147,
       "fresh_success": 22
     }
   },
@@ -167,7 +167,7 @@
     },
     "source_counts": {
       "jobicy": 413,
-      "arbeitnow": 868
+      "arbeitnow": 821
     }
   },
   "build_sha256_16": null,
