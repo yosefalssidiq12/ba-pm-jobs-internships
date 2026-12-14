@@ -45,6 +45,23 @@ def slug(s):
 def norm(s):
     return re.sub(r"[^a-z0-9\u0600-\u06FF]+", "", (s or "").lower())
 
+NICHE_PATTERNS = {
+    "marketing": r"تسويق|ماركت|marketing|social media|سوشيال|\bseo\b|سيو|content|محتوى|brand|براند|media buy|ميديا باير|digital|رقمي|growth|نمو|performance|أداء",
+    "bapm": r"محلل أعمال|تحليل أعمال|business analyst|business process analyst|process analyst|systems analyst|محلل نظم|product manager|مدير منتج|product owner|مالك منتج|product delivery|scrum|سكرام|project manager|مدير مشاريع|إدارة مشاريع|project coordinator|business intelligence|ذكاء أعمال|product specialist|منتج",
+    "ai": r"ذكاء اصطناعي|ذكاء إصطناعي|تعلم آلي|machine learning|artificial intelligence|\bai\b|أتمتة|automation|data scien|عالم بيانات|prompt|llm|chatbot|روبوت",
+}
+# Titles that are clearly not the vertical even when a keyword sneaks in.
+NICHE_EXCLUDE = r"مندوب مبيعات|مبيعات خارجية|مبيعات داخلية|كول سنتر|تلي سيلز|telesales|سائق|عامل|مخازن|wholesale|توزيع"
+
+def is_relevant(site, title):
+    t = (title or "")
+    pats = NICHE_PATTERNS.get(site)
+    if not pats:
+        return True
+    if re.search(NICHE_EXCLUDE, t, re.I):
+        return False
+    return re.search(pats, t, re.I) is not None
+
 def build_card(rec, today):
     title = (rec.get("title") or "").strip()
     company = (rec.get("company") or "").strip() or "Not stated"
@@ -143,6 +160,9 @@ def main():
 
     cards = []
     for rec in rows:
+        if not is_relevant(a.site, rec.get("title")):
+            sec["skipped_irrelevant"] = sec.get("skipped_irrelevant", 0) + 1
+            continue
         try:
             c = build_card(rec, a.date)
             validate_card(c)
