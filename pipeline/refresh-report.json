@@ -1,13 +1,14 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-14T16:18:54.988561+00:00",
+  "run_at": "2026-12-14T17:24:47.138535+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 70,
-    "bounded_content_check": 1
+    "bounded_content_check": 4
   },
   "carried": [
     "senior-lead-product-manager-h-f-hubvisory-senior-lead-product-manager-h-f-paris-137514",
+    "product-lead-m-w-d-consumer-apps-growth-ai-bodyfast-gmbh-product-lead-consumer-apps-growth",
     "technical-office-project-manager-confidential-b80014",
     "sport-saas-product-manager-amasi-7b725e",
     "servicenow-not-stated-7aeed611",
@@ -81,15 +82,15 @@
   "counts": {
     "publishable": 76,
     "prev": 76,
-    "fresh": 71,
-    "carried": 62,
+    "fresh": 74,
+    "carried": 63,
     "archived": 0,
     "excluded": 1
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 134,
-      "fresh_success": 17
+      "eligible": 149,
+      "fresh_success": 22
     }
   },
   "publication_gate": {
@@ -107,7 +108,7 @@
     },
     "source_counts": {
       "jobicy": 413,
-      "arbeitnow": 816
+      "arbeitnow": 836
     }
   },
   "build_sha256_16": null,
@@ -116,7 +117,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 11,
+    "eligible": 0,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -134,6 +135,6 @@
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 156,
-    "capped_global": 57
+    "capped_global": 61
   }
 }
