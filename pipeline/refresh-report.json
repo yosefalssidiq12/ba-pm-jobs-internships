@@ -1,12 +1,13 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-14T17:24:47.138535+00:00",
+  "run_at": "2026-12-14T18:00:42.967222+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 70,
-    "bounded_content_check": 4
+    "bounded_content_check": 2
   },
   "carried": [
+    "product-manager-paper-io-2-voodoo-product-manager-paperio-2-paris-127219",
     "senior-lead-product-manager-h-f-hubvisory-senior-lead-product-manager-h-f-paris-137514",
     "product-lead-m-w-d-consumer-apps-growth-ai-bodyfast-gmbh-product-lead-consumer-apps-growth",
     "technical-office-project-manager-confidential-b80014",
@@ -14,6 +15,7 @@
     "servicenow-not-stated-7aeed611",
     "senior-system-and-bsuiness-analyst-product-owner-exab-a83c06",
     "senior-project-manager-adi-real-estate-investments-de499a",
+    "senior-product-manager-m-f-d-alphapet-ventures-gmbh-senior-product-manager-munich-145411",
     "senior-product-manager-fixed-solutions-a50bfe",
     "senior-financial-and-business-analyst-riseup-endemag-for-administrative-skills-d-2c7cbc",
     "senior-business-process-analyst-tamweely-c487b7",
@@ -76,20 +78,24 @@
     {
       "id": "staff-product-manager-ai-applications-deepgram-161391",
       "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "project-manager-digital-solutions-m-w-d-msp-ag-project-manager-digital-solutions-hamburg-3",
+      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
   "counts": {
-    "publishable": 76,
+    "publishable": 142,
     "prev": 76,
-    "fresh": 74,
-    "carried": 63,
+    "fresh": 72,
+    "carried": 65,
     "archived": 0,
-    "excluded": 1
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 149,
+      "eligible": 156,
       "fresh_success": 22
     }
   },
@@ -108,7 +114,7 @@
     },
     "source_counts": {
       "jobicy": 413,
-      "arbeitnow": 836
+      "arbeitnow": 868
     }
   },
   "build_sha256_16": null,
@@ -124,17 +130,23 @@
     "unchecked": 0
   },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
-    "seed_rows": 226,
-    "folded": 0,
+    "seed_rows": 302,
+    "folded": 53,
     "skipped_duplicate": 70,
     "skipped_invalid": 0,
     "site": "bapm",
-    "source_counts": {},
+    "source_counts": {
+      "لينكدإن": 25,
+      "فاوند إت الخليج": 4,
+      "وظف.كوم": 2,
+      "بيت.كوم": 6,
+      "Naukri Gulf": 16
+    },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 156,
-    "capped_global": 61
+    "skipped_irrelevant": 179,
+    "capped_global": 48
   }
 }
