@@ -129,15 +129,31 @@ def main():
             seen_urls.add(u)
         deduped.append(j)
     removed_urls = len(payload["jobs"]) - len(deduped)
-    if removed_urls:
+    # Relevance guard: an Egypt board row only stays on a site whose vertical
+    # its title matches. Keeps a BA/PM site from filling up with wholesale and
+    # telesales roles just because they are Egyptian.
+    EGYPT_SOURCES = {"wuzzuf", "forasna", "bayt", "indeed"}
+    pruned = 0
+    if NICHE_PATTERNS.get(a.site):
+        kept = []
+        for j in deduped:
+            src = (j.get("source") or "").lower()
+            if (j.get("region") == "Egypt" and src in EGYPT_SOURCES
+                    and not is_relevant(a.site, j.get("title"))):
+                pruned += 1
+                continue
+            kept.append(j)
+        deduped = kept
+    if removed_urls or pruned:
         payload["jobs"] = deduped
     sec = {"status": "skipped", "reason": None, "seed_rows": 0,
            "folded": 0, "skipped_duplicate": 0, "skipped_invalid": 0,
            "site": a.site, "source_counts": {}}
     sec["removed_duplicate_urls"] = removed_urls
+    sec["pruned_irrelevant"] = pruned
 
     if not os.path.exists(a.seed):
-        if removed_urls:
+        if removed_urls or pruned:
             payload["jobs"].sort(key=sort_key, reverse=True)
             atomic_dump(payload, a.data)
             report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
@@ -180,7 +196,7 @@ def main():
 
     if not cards:
         sec["status"] = "zero"
-        if removed_urls:
+        if removed_urls or pruned:
             payload["jobs"].sort(key=sort_key, reverse=True)
             atomic_dump(payload, a.data)
             report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
