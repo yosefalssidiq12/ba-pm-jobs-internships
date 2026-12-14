@@ -1,6 +1,6 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-14T15:15:52.880826+00:00",
+  "run_at": "2026-12-14T15:43:43.081664+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 275,
@@ -9,6 +9,7 @@
   "carried": [
     "technical-office-project-manager-confidential-b80014",
     "sport-saas-product-manager-amasi-7b725e",
+    "servicenow-not-stated-7aeed611",
     "senior-system-and-bsuiness-analyst-product-owner-exab-a83c06",
     "senior-project-manager-adi-real-estate-investments-de499a",
     "senior-product-manager-fixed-solutions-a50bfe",
@@ -18,6 +19,19 @@
     "project-manager-btl-marketing-activations-care-direct-b8bc11",
     "project-manager-architectural-engineer-fantasia-resort-tbk-developments-d9cb94",
     "product-manager-animal-health-dakahlia-group-70575f",
+    "not-stated-ffa95f94",
+    "not-stated-d7fa528e",
+    "not-stated-cdc23c67",
+    "not-stated-ca12b61d",
+    "not-stated-b93d0f45",
+    "not-stated-9e4d92b8",
+    "not-stated-7732b089",
+    "not-stated-307f9407",
+    "not-stated-28777698",
+    "not-stated-09bbbd31",
+    "eskadenia-not-stated-82cfeae6",
+    "erpnext-not-stated-f52980d8",
+    "erp-not-stated-2c376463",
     "clinical-product-specialist-aesthetic-equipment-dna-nexus-distribution-d1c003",
     "agile-product-delivery-lead-brainsstem-for-training-and-development-2a534f",
     "project-manager-naguib-selim-35bbbd",
@@ -58,15 +72,15 @@
   "prev_jobicy_status_checked": 205,
   "counts": {
     "publishable": 330,
-    "prev": 311,
+    "prev": 330,
     "fresh": 277,
-    "carried": 39,
+    "carried": 53,
     "archived": 0,
     "excluded": 1
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 149,
+      "eligible": 145,
       "fresh_success": 19
     }
   },
@@ -101,19 +115,14 @@
     "unchecked": 0
   },
   "egypt": {
-    "status": "ok",
+    "status": "zero",
     "reason": null,
     "seed_rows": 217,
-    "folded": 14,
-    "skipped_duplicate": 47,
+    "folded": 0,
+    "skipped_duplicate": 61,
     "skipped_invalid": 0,
     "site": "bapm",
-    "source_counts": {
-      "Tanqeeb/Naukri Gulf": 2,
-      "Tanqeeb/بيت.كوم": 5,
-      "Tanqeeb/لينكدإن": 5,
-      "Tanqeeb": 2
-    },
+    "source_counts": {},
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 156
