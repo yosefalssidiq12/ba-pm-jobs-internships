@@ -1,13 +1,12 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-14T19:46:27.990245+00:00",
+  "run_at": "2026-12-14T22:35:19.867889+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 70,
-    "bounded_content_check": 2
+    "bounded_content_check": 3
   },
   "carried": [
-    "product-manager-paper-io-2-voodoo-product-manager-paperio-2-paris-127219",
     "senior-lead-product-manager-h-f-hubvisory-senior-lead-product-manager-h-f-paris-137514",
     "product-lead-m-w-d-consumer-apps-growth-ai-bodyfast-gmbh-product-lead-consumer-apps-growth",
     "technical-office-project-manager-confidential-b80014",
@@ -139,17 +138,17 @@
   ],
   "errors": [],
   "counts": {
-    "publishable": 142,
+    "publishable": 157,
     "prev": 142,
-    "fresh": 72,
-    "carried": 118,
+    "fresh": 73,
+    "carried": 117,
     "archived": 0,
     "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 147,
-      "fresh_success": 22
+      "eligible": 148,
+      "fresh_success": 26
     }
   },
   "publication_gate": {
@@ -167,7 +166,7 @@
     },
     "source_counts": {
       "jobicy": 413,
-      "arbeitnow": 821
+      "arbeitnow": 826
     }
   },
   "build_sha256_16": null,
@@ -183,17 +182,19 @@
     "unchecked": 0
   },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
-    "seed_rows": 302,
-    "folded": 0,
+    "seed_rows": 317,
+    "folded": 12,
     "skipped_duplicate": 123,
     "skipped_invalid": 0,
     "site": "bapm",
-    "source_counts": {},
+    "source_counts": {
+      "LinkedIn": 12
+    },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 179,
-    "capped_global": 48
+    "skipped_irrelevant": 182,
+    "capped_global": 45
   }
 }
