@@ -160,7 +160,7 @@ jobs:
           cp "$DATA" /tmp/efold-backup-data.json
           cp pipeline/refresh-report.json /tmp/efold-backup-report.json
           EC=0
-          python3 pipeline/egypt_fold_v4.py --site "${SITE_SLUG}" \
+          python3 pipeline/egypt_fold.py --site "${SITE_SLUG}" \
             --data "$DATA" --report pipeline/refresh-report.json \
             --seed pipeline/egypt-seed.json --date "$(date -u +%F)" || EC=$?
           if [ "$EC" -ne 0 ]; then
