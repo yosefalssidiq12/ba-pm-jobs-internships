@@ -1,9 +1,9 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-14T16:08:17.494544+00:00",
+  "run_at": "2026-12-14T16:17:00.971978+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 275,
+    "jobicy_status_endpoint": 70,
     "bounded_content_check": 1
   },
   "carried": [
@@ -34,15 +34,23 @@
     "erpnext-not-stated-f52980d8",
     "erp-not-stated-2c376463",
     "clinical-product-specialist-aesthetic-equipment-dna-nexus-distribution-d1c003",
+    "business-intelligence-developer-tp-995eb305",
+    "associate-product-manager-pharco-corporation-b51c7623",
     "agile-product-delivery-lead-brainsstem-for-training-and-development-2a534f",
+    "senior-business-analyst-electrolux-group-be4170c5",
     "project-manager-naguib-selim-35bbbd",
+    "deloitte-innovation-hub-pharma-manufacturing-technology-busi-6a6ad514",
     "senior-technical-project-manager-project-manager-37c5fb",
     "project-manager-project-manager-c77981",
     "project-manager-j-t-express-egypt-5982b1",
+    "data-product-owner-senior-lead-vodafone-79ec841d",
     "assistant-product-manager-vision-cosmetics-63fecf",
     "rolling-stock-assistant-project-manager-hyundai-rotem-34d389",
     "business-analyst-mts-it-f24cd8",
+    "business-analyst-amazon-mena-amazon-cc686a3b",
+    "senior-product-owner-vois-vois-610ce5cd",
     "project-manager-civil-works-confidential-07b792",
+    "product-manager-atlas-copco-group-15c3bbaf",
     "assistant-project-manager-hyundai-rotem-5f6eef",
     "project-coordinator-arias-egypt-0ccda7",
     "product-specialist-groovy-medical-spa-dcfc73",
@@ -70,18 +78,17 @@
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 205,
   "counts": {
     "publishable": 76,
-    "prev": 330,
-    "fresh": 276,
-    "carried": 54,
+    "prev": 76,
+    "fresh": 71,
+    "carried": 62,
     "archived": 0,
     "excluded": 1
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 149,
+      "eligible": 134,
       "fresh_success": 17
     }
   },
@@ -100,7 +107,7 @@
     },
     "source_counts": {
       "jobicy": 413,
-      "arbeitnow": 867
+      "arbeitnow": 816
     }
   },
   "build_sha256_16": null,
@@ -116,19 +123,17 @@
     "unchecked": 0
   },
   "egypt": {
-    "status": "ok",
+    "status": "zero",
     "reason": null,
     "seed_rows": 226,
-    "folded": 8,
-    "skipped_duplicate": 62,
+    "folded": 0,
+    "skipped_duplicate": 70,
     "skipped_invalid": 0,
     "site": "bapm",
-    "source_counts": {
-      "LinkedIn": 8
-    },
+    "source_counts": {},
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 156,
-    "capped_global": 262
+    "capped_global": 57
   }
 }
