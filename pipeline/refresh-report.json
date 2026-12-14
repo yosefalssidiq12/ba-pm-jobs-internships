@@ -1,12 +1,13 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-14T15:43:43.081664+00:00",
+  "run_at": "2026-12-14T16:08:17.494544+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 275,
-    "bounded_content_check": 2
+    "bounded_content_check": 1
   },
   "carried": [
+    "senior-lead-product-manager-h-f-hubvisory-senior-lead-product-manager-h-f-paris-137514",
     "technical-office-project-manager-confidential-b80014",
     "sport-saas-product-manager-amasi-7b725e",
     "servicenow-not-stated-7aeed611",
@@ -71,17 +72,17 @@
   "errors": [],
   "prev_jobicy_status_checked": 205,
   "counts": {
-    "publishable": 330,
+    "publishable": 76,
     "prev": 330,
-    "fresh": 277,
-    "carried": 53,
+    "fresh": 276,
+    "carried": 54,
     "archived": 0,
     "excluded": 1
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 145,
-      "fresh_success": 19
+      "eligible": 149,
+      "fresh_success": 17
     }
   },
   "publication_gate": {
@@ -99,7 +100,7 @@
     },
     "source_counts": {
       "jobicy": 413,
-      "arbeitnow": 855
+      "arbeitnow": 867
     }
   },
   "build_sha256_16": null,
@@ -115,16 +116,19 @@
     "unchecked": 0
   },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
-    "seed_rows": 217,
-    "folded": 0,
-    "skipped_duplicate": 61,
+    "seed_rows": 226,
+    "folded": 8,
+    "skipped_duplicate": 62,
     "skipped_invalid": 0,
     "site": "bapm",
-    "source_counts": {},
+    "source_counts": {
+      "LinkedIn": 8
+    },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
-    "skipped_irrelevant": 156
+    "skipped_irrelevant": 156,
+    "capped_global": 262
   }
 }
