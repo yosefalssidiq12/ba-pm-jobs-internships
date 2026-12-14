@@ -1,6 +1,6 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-14T14:53:02.687020+00:00",
+  "run_at": "2026-12-14T14:56:24.465468+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 270,
@@ -224,8 +224,8 @@
   "errors": [],
   "prev_jobicy_status_checked": 201,
   "counts": {
-    "publishable": 474,
-    "prev": 472,
+    "publishable": 311,
+    "prev": 474,
     "fresh": 272,
     "carried": 202,
     "archived": 0,
@@ -277,6 +277,7 @@
     "site": "bapm",
     "source_counts": {},
     "removed_duplicate_urls": 0,
+    "pruned_irrelevant": 163,
     "skipped_irrelevant": 156
   }
 }
