@@ -1,6 +1,6 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-15T09:49:21.450872+00:00",
+  "run_at": "2026-12-15T09:52:51.686109+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 68,
@@ -189,6 +189,7 @@
     "trianglz-llc-054b065f",
     "2p-perfect-presentation-bbb4d471",
     "product-manager-eva-pharma-0280933c",
+    "business-analyst-salesforce-delivery-arcsen-1d52cd55",
     "pmo-vois-vodafone-41582d0b",
     "senior-product-owner-the-hr-game-49bf17f4",
     "project-manager-residential-projects-class-2009-2010-company-b08e30e9",
@@ -207,7 +208,18 @@
     "product-manager-geely-abou-ghaly-motors-b2fd79f4",
     "sap-project-manager-solution-architect-8-month-m-ller-s-solu-c17573af",
     "salesforce-capgemini-6dbc53e2",
-    "alexandria-for-programming-8f14eebc"
+    "alexandria-for-programming-8f14eebc",
+    "construction-project-manager-eva-pharma-aaa268f3",
+    "technical-product-manager-global-remote-tjm-labs-51df2d75",
+    "product-owner-company-00908008",
+    "senior-business-analyst-3-4-months-contract-remote-octopus-b-e349b354",
+    "product-owner-mid-level-senior-lending-sarmad-b3f731fc",
+    "armanious-foundation-project-manager-eva-pharma-0198cb40",
+    "senior-product-manager-monitoring-research-lucidya-3d964257",
+    "product-manager-on-site-full-time-octopus-by-rtg-robusta-5d6c006e",
+    "senior-business-analyst-advansys-837e19d2",
+    "servicenow-business-analyst-m-ller-s-solutions-99c86b54",
+    "scrum-master-sarmad-76a54ce5"
   ],
   "archived": [],
   "excluded": [
@@ -226,10 +238,10 @@
   ],
   "errors": [],
   "counts": {
-    "publishable": 263,
-    "prev": 248,
+    "publishable": 268,
+    "prev": 263,
     "fresh": 70,
-    "carried": 201,
+    "carried": 213,
     "archived": 0,
     "excluded": 3
   },
@@ -272,32 +284,32 @@
   "publication_gate_postfold": {
     "passed": true,
     "breaches": [],
-    "final": 263,
-    "prev": 248
+    "final": 268,
+    "prev": 263
   },
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 241,
-    "folded": 12,
-    "skipped_duplicate": 223,
+    "seed_rows": 245,
+    "folded": 4,
+    "skipped_duplicate": 235,
     "skipped_invalid": 0,
     "site": "bapm",
     "source_counts": {
-      "Workable": 12
+      "Workable": 4
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 6,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 119,
+      "Full-time": 121,
       "Part-time": 0,
       "Contract": 5,
       "Internship": 3,
-      "Not stated": 156
+      "Not stated": 158
     },
-    "capped_global": 20,
+    "capped_global": 19,
     "capped_total": 0
   }
 }
