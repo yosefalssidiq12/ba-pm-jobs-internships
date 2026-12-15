@@ -1,6 +1,6 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-15T09:52:51.686109+00:00",
+  "run_at": "2026-12-15T10:03:53.518305+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 68,
@@ -207,15 +207,19 @@
     "vodafone-914b9a8f",
     "product-manager-geely-abou-ghaly-motors-b2fd79f4",
     "sap-project-manager-solution-architect-8-month-m-ller-s-solu-c17573af",
+    "senior-project-coordinator-egypt-education-platform-a65352e8",
     "salesforce-capgemini-6dbc53e2",
     "alexandria-for-programming-8f14eebc",
     "construction-project-manager-eva-pharma-aaa268f3",
     "technical-product-manager-global-remote-tjm-labs-51df2d75",
     "product-owner-company-00908008",
     "senior-business-analyst-3-4-months-contract-remote-octopus-b-e349b354",
+    "design-project-manager-ssc-hr-solutions-f63b3f6b",
     "product-owner-mid-level-senior-lending-sarmad-b3f731fc",
+    "business-intelligence-analyst-commercial-oil-gas-industrial--6b366b4e",
     "armanious-foundation-project-manager-eva-pharma-0198cb40",
     "senior-product-manager-monitoring-research-lucidya-3d964257",
+    "senior-scrum-master-company-0d31ab99",
     "product-manager-on-site-full-time-octopus-by-rtg-robusta-5d6c006e",
     "senior-business-analyst-advansys-837e19d2",
     "servicenow-business-analyst-m-ller-s-solutions-99c86b54",
@@ -238,10 +242,10 @@
   ],
   "errors": [],
   "counts": {
-    "publishable": 268,
-    "prev": 263,
+    "publishable": 273,
+    "prev": 268,
     "fresh": 70,
-    "carried": 213,
+    "carried": 217,
     "archived": 0,
     "excluded": 3
   },
@@ -284,32 +288,32 @@
   "publication_gate_postfold": {
     "passed": true,
     "breaches": [],
-    "final": 268,
-    "prev": 263
+    "final": 273,
+    "prev": 268
   },
   "egypt": {
     "status": "ok",
     "reason": null,
-    "seed_rows": 245,
+    "seed_rows": 249,
     "folded": 4,
-    "skipped_duplicate": 235,
+    "skipped_duplicate": 239,
     "skipped_invalid": 0,
     "site": "bapm",
     "source_counts": {
-      "Workable": 4
+      "Wuzzuf": 4
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 6,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 121,
+      "Full-time": 125,
       "Part-time": 0,
       "Contract": 5,
       "Internship": 3,
       "Not stated": 158
     },
-    "capped_global": 19,
+    "capped_global": 18,
     "capped_total": 0
   }
 }
