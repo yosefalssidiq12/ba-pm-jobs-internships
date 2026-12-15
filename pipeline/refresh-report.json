@@ -1,10 +1,10 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-15T08:28:48.914619+00:00",
+  "run_at": "2026-12-15T09:42:11.559147+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 68,
-    "bounded_content_check": 2
+    "bounded_content_check": 3
   },
   "carried": [
     "stagiaire-assistant-product-owner-sant-fr-h-f-agence-du-num--stagiaire-assistant-product-o",
@@ -227,14 +227,14 @@
   "counts": {
     "publishable": 248,
     "prev": 248,
-    "fresh": 70,
+    "fresh": 71,
     "carried": 200,
     "archived": 0,
     "excluded": 3
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 158,
+      "eligible": 155,
       "fresh_success": 20
     }
   },
@@ -252,8 +252,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 413,
-      "arbeitnow": 872
+      "jobicy": 412,
+      "arbeitnow": 852
     }
   },
   "build_sha256_16": null,
@@ -286,8 +286,8 @@
       "Part-time": 0,
       "Contract": 3,
       "Internship": 3,
-      "Not stated": 152
+      "Not stated": 153
     },
-    "capped_global": 22
+    "capped_global": 23
   }
 }
