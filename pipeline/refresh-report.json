@@ -1,12 +1,13 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-15T09:42:11.559147+00:00",
+  "run_at": "2026-12-15T09:49:21.450872+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 68,
-    "bounded_content_check": 3
+    "bounded_content_check": 2
   },
   "carried": [
+    "senior-product-manager-application-performance-monitoring-da-senior-product-manager-applic",
     "stagiaire-assistant-product-owner-sant-fr-h-f-agence-du-num--stagiaire-assistant-product-o",
     "servicenow-not-stated-7aeed611",
     "not-stated-ffa95f94",
@@ -225,17 +226,17 @@
   ],
   "errors": [],
   "counts": {
-    "publishable": 248,
+    "publishable": 263,
     "prev": 248,
-    "fresh": 71,
-    "carried": 200,
+    "fresh": 70,
+    "carried": 201,
     "archived": 0,
     "excluded": 3
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 155,
-      "fresh_success": 20
+      "eligible": 160,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -253,7 +254,7 @@
     },
     "source_counts": {
       "jobicy": 412,
-      "arbeitnow": 852
+      "arbeitnow": 878
     }
   },
   "build_sha256_16": null,
@@ -268,26 +269,35 @@
     "dropped": 0,
     "unchecked": 0
   },
+  "publication_gate_postfold": {
+    "passed": true,
+    "breaches": [],
+    "final": 263,
+    "prev": 248
+  },
   "egypt": {
-    "status": "zero",
+    "status": "ok",
     "reason": null,
-    "seed_rows": 226,
-    "folded": 0,
-    "skipped_duplicate": 220,
+    "seed_rows": 241,
+    "folded": 12,
+    "skipped_duplicate": 223,
     "skipped_invalid": 0,
     "site": "bapm",
-    "source_counts": {},
+    "source_counts": {
+      "Workable": 12
+    },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 6,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 112,
+      "Full-time": 119,
       "Part-time": 0,
-      "Contract": 3,
+      "Contract": 5,
       "Internship": 3,
-      "Not stated": 153
+      "Not stated": 156
     },
-    "capped_global": 23
+    "capped_global": 20,
+    "capped_total": 0
   }
 }
