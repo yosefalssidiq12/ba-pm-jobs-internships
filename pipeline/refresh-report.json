@@ -1,6 +1,6 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-15T08:27:25.562478+00:00",
+  "run_at": "2026-12-15T08:28:48.914619+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 68,
@@ -262,7 +262,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 36,
+    "eligible": 0,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
