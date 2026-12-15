@@ -232,6 +232,24 @@ def main():
     atomic_dump(payload, a.data)
     sec["status"] = "ok"; sec["folded"] = len(cards)
     report.setdefault("counts", {})["publishable"] = len(payload["jobs"])
+
+    # Post-fold publication gate: this is the first moment the count is final,
+    # so it is the only correct place to compare against the previous snapshot.
+    final_n = len(payload["jobs"])
+    prev_n = int((report.get("counts") or {}).get("prev") or 0)
+    breaches = []
+    if prev_n >= 10 and final_n < 0.5 * prev_n:
+        breaches.append("catastrophic drop: final publishable %d < 50%% of prev %d" % (final_n, prev_n))
+    if final_n < 5:
+        breaches.append("absolute floor: final publishable %d < 5" % final_n)
+    report["publication_gate_postfold"] = {"passed": not breaches, "breaches": breaches,
+                                           "final": final_n, "prev": prev_n}
+    atomic_dump(report, a.report)
+    if breaches:
+        print("POST-FOLD PUBLICATION GATE FAILED - nothing published:")
+        for b in breaches:
+            print(" -", b)
+        return 3
     report["egypt"] = sec
     atomic_dump(report, a.report)
     print("egypt_fold: folded %d Egypt cards (%d duplicate, %d invalid) -> %d total"
