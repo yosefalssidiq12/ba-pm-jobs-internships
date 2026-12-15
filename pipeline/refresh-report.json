@@ -1,6 +1,6 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-15T08:17:30.836151+00:00",
+  "run_at": "2026-12-15T08:27:25.562478+00:00",
   "dry_run": false,
   "fresh_verified": {
     "jobicy_status_endpoint": 68,
@@ -280,6 +280,14 @@
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 6,
+    "internships_added": 0,
+    "type_counts": {
+      "Full-time": 112,
+      "Part-time": 0,
+      "Contract": 3,
+      "Internship": 3,
+      "Not stated": 152
+    },
     "capped_global": 22
   }
 }
