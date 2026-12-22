@@ -1,292 +1,1026 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-21T17:45:50.013306+00:00",
+  "run_at": "2026-12-22T15:43:40.101004+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 61,
-    "bounded_content_check": 4
+    "jobicy_status_endpoint": 72,
+    "bounded_content_check": 3
   },
-  "carried": [
-    "senior-ux-ui-design-jobgether-senior-ux-ui-design-germany-212028",
-    "staff-technical-program-manager-f-m-d-orbem-staff-technical-program-manager-munich-242271",
-    "senior-technical-project-manager-databricks-client-projects--senior-technical-project-mana",
-    "servicenow-not-stated-7aeed611",
-    "senior-odoo-project-manager-odootec-cba29336",
-    "project-manager-fame-for-trading-and-contracting-co-d821f567",
-    "project-coordinator-itsc-b78f6f1c",
-    "not-stated-ffa95f94",
-    "not-stated-d7fa528e",
-    "not-stated-cdc23c67",
-    "not-stated-ca12b61d",
-    "not-stated-b93d0f45",
-    "not-stated-9e4d92b8",
-    "not-stated-7732b089",
-    "not-stated-307f9407",
-    "not-stated-28777698",
-    "not-stated-09bbbd31",
-    "junior-technical-project-manager-helmets-integrated-projects-e597208d",
-    "eskadenia-not-stated-82cfeae6",
-    "erpnext-not-stated-f52980d8",
-    "erp-not-stated-2c376463",
-    "technical-office-project-manager-confidential-22f16fe7",
-    "sr-staff-product-manager-cloud-edb-d52c31a5",
-    "sport-saas-product-manager-amasi-8343682a",
-    "senior-system-and-bsuiness-analyst-product-owner-exab-72d18e14",
-    "senior-project-manager-adi-real-estate-investments-9cc0735e",
-    "senior-product-manager-yubico-85a52904",
-    "senior-product-manager-paper-io-2-voodoo-53d9e74f",
-    "senior-product-manager-m-f-d-alphapet-ventures-gmbh-c749ec2b",
-    "senior-product-manager-fixed-solutions-363a1a63",
-    "senior-product-manager-ad-tech-newsweek-f37e6a18",
-    "senior-lead-product-manager-h-f-hubvisory-c004c309",
-    "senior-financial-and-business-analyst-riseup-endemag-for-adm-6517ee6a",
-    "senior-digital-project-manager-latam-fueled-f06f5e19",
-    "senior-business-process-analyst-tamweely-bf36823b",
-    "r-d-project-manager-groupe-atlantic-4446113d",
-    "project-manager-btl-marketing-activations-care-direct-8d30460b",
-    "project-manager-architectural-engineer-fantasia-resort-tbk-d-b8fed2dc",
-    "product-manager-paper-io-2-voodoo-8f9f4a85",
-    "product-manager-community-strategy-binance-8099be7c",
-    "product-manager-animal-health-dakahlia-group-d47daf02",
-    "product-manager-administration-governance-supabase-be509ed6",
-    "principal-product-manager-personalization-spotify-8946ed6a",
-    "principal-product-manager-format-foundations-spotify-e228cb66",
-    "kyb-product-manager-binance-3673c8ad",
-    "clinical-product-specialist-aesthetic-equipment-dna-nexus-di-14ccff89",
-    "business-intelligence-developer-tp-995eb305",
-    "business-analyst-siira-eeda01fc",
-    "associate-product-manager-pharco-corporation-b51c7623",
-    "assistant-project-manager-el-gouna-orascom-development-egypt-d63f39e3",
-    "agile-product-delivery-lead-brainsstem-for-training-and-deve-b8004540",
-    "staff-product-manager-firefox-enterprise-mozilla-717dc6c8",
-    "senior-product-manager-smart-metering-steering-m-f-d-1komma5-e095e3f1",
-    "senior-product-manager-billing-engine-platforms-monetization-0591ae3e",
-    "senior-business-analyst-electrolux-group-be4170c5",
-    "project-manager-ubuntu-embedded-systems-canonical-08972d24",
-    "project-manager-naguib-selim-32fc6538",
-    "project-manager-elevators-company-312e4df4",
-    "product-manager-auth-supabase-d97ed3bc",
-    "junior-project-manager-canonical-8d6773d7",
-    "deloitte-innovation-hub-pharma-manufacturing-technology-busi-6a6ad514",
-    "technical-project-manager-tatweer-petroleum-ddc4e667",
-    "sr-product-manager-core-experience-prosper-02afe61a",
-    "senior-technical-product-manager-cloud-focus-consulting-llc-59fe4ade",
-    "senior-professional-services-project-manager-paris-gitlab-7030d82d",
-    "senior-product-manager-prepaid-cards-tremendous-3d2e08e1",
-    "scrum-master-large-medical-group-cairo-al01-pillars-consulta-cc4ca45f",
-    "business-analyst-tatweer-petroleum-bfe94840",
-    "senior-technical-project-manager-lenovo-f5d42df9",
-    "product-manager-tsk-593a16c7",
-    "etic-scrum-master-graduate-program-german-speaker-pwc-1e3c054c",
-    "etic-project-manager-senior-manager-pwc-da2cdd8a",
-    "business-analyst-tsk-a99ac7c8",
-    "assistant-project-manager-snc-lavalin-fayez-engineering-49796aec",
-    "senior-technical-project-manager-project-manager-2a364332",
-    "project-manager-project-manager-8e562480",
-    "project-manager-j-t-express-egypt-2746fa7b",
-    "product-owner-geidea-ae83e6c6",
-    "product-manager-finergi-optasia-b53da144",
-    "data-product-owner-senior-lead-vodafone-79ec841d",
-    "assistant-product-manager-vision-cosmetics-d1d9cb2f",
-    "senior-scrum-master-al-ahly-momkn-4a228a1a",
-    "senior-product-manager-cybersecurity-remote-cognna-e1fc0117",
-    "senior-product-manager-areeb-89099059",
-    "senior-product-manager-al-ahly-momkn-8b674fd7",
-    "scrum-master-dawam-e8b32841",
-    "rolling-stock-assistant-project-manager-hyundai-rotem-d4d518b0",
-    "product-manager-networking-ingram-micro-1f756b2c",
-    "product-manager-al-ahly-momkn-541df8e7",
-    "payments-business-analyst-tph-dxc-technology-8728a083",
-    "innovation-product-manager-al-ahly-momkn-08b25c54",
-    "business-analyst-mts-it-74c1fe3e",
-    "business-analyst-dawam-9a787ffe",
-    "business-analyst-amazon-mena-amazon-cc686a3b",
-    "technical-project-manager-seo-carazo-enterprise-sl-9b408615",
-    "senior-product-owner-vois-vois-610ce5cd",
-    "project-manager-civil-works-confidential-050b2dfe",
-    "product-manager-atlas-copco-group-15c3bbaf",
-    "assistant-project-manager-hyundai-rotem-ece41026",
-    "vision-cosmetics-fecf84f0",
-    "project-manager-new-products-development-eva-pharma-290e74d9",
-    "technical-project-manager-konan-doxter-synapse-analytics-a0ee2daa",
-    "speedaf-egypt-b21cff56",
-    "site-project-manager-khatib-alami-24ff23e4",
-    "rbu-africa-nissan-372146d8",
-    "project-coordinator-arias-egypt-bddbac51",
-    "product-manager-khazna-bd2ccac8",
-    "geidea-99f39368",
-    "bayzat-165fb665",
-    "assistant-project-manager-atkinsr-alis-f25c816b",
-    "2p-perfect-presentation-460bd4df",
-    "product-manager-product-engineer-egypt-bask-health-ed19a5fd",
-    "rbu-nissan-a154664a",
-    "bayzat-e9a5dc78",
-    "software-project-manager-dsquares-59164a51",
-    "senior-business-analyst-qnbeyond-plus-7607d177",
-    "scrum-master-intern-moneyfellows-93389cea",
-    "scrum-master-delivery-manager-company-7662734e",
-    "saas-product-manager-qureos-d99b4ddf",
-    "ingram-micro-e0edc423",
-    "bask-health-4cdd1c1e",
-    "saas-product-manager-nexus-analytica-70a2febc",
-    "project-manager-company-f50053ad",
-    "product-specialist-groovy-medical-spa-0026619f",
-    "product-manager-comscope-zebra-ingram-micro-5c3e2342",
-    "it-product-owner-speedaf-egypt-e0a932f8",
-    "ingram-micro-367d9772",
-    "eva-pharma-d5fa0f55",
-    "project-manager-gmc-dc3f90d6",
-    "project-manager-banking-sector-valleysoft-7bbc319c",
-    "finergi-optasia-e8760794",
-    "software-project-manager-company-b34551bd",
-    "saas-qureos-c467124a",
-    "project-manager-digital-business-solutions-yzh-0a285b49",
-    "product-owner-easykash-ded9971e",
-    "fekra-technologies-5eefc8ef",
-    "etic-business-analyst-manager-german-speaker-only-pwc-egypt--a8cc18d9",
-    "software-sr-project-manager-sumerge-131692ea",
-    "senior-product-manager-dkt-egypt-a6c51089",
-    "senior-business-analyst-si-ware-systems-ef35e55f",
-    "project-manager-ritzy-developments-90065172",
-    "project-coordinator-thrive-for-restaurant-management-dc1f9415",
-    "geidea-c0ce7da7",
-    "product-manager-wego-pte-ltd-9590795d",
-    "business-analyst-amazon-mena-souq-com-for-e-commerce-llc-64dc1257",
-    "amazon-0b6f2021",
-    "vbu-vodafone-28c7f420",
-    "sd-wan-product-manager-senior-orange-b7109001",
-    "khazna-e20b67a4",
-    "business-analyst-product-owner-limitlesscode-b3762584",
-    "vodafone-e8c2644e",
-    "senior-product-owner-vois-vodafone-59b51072",
-    "scrum-master-lead-vodafone-qatar-db13b5f2",
-    "scrum-master-lead-vodafone-3c6c3cb6",
-    "product-specialist-medical-devices-target-for-medical-equipm-3c9b1306",
-    "product-manager-hayah-laboratories-30c8ac33",
-    "pioneer-pharm-a42ae821",
-    "etic-scrum-master-pwc-38bd829d",
-    "architect-project-manager-engineer-confidential-59ed5ec5",
-    "senior-software-project-manager-arcsen-6ec58161",
-    "scrum-master-lead-vodafone-egypt-4f8f886e",
-    "vois-vois-0b70c750",
-    "vodafone-f341a21c",
-    "mid-senior-project-manager-hybrid-rtg-robusta-6e71b644",
-    "business-analyst-the-hr-game-d6643e8f",
-    "business-analyst-company-fc45f5cc",
-    "temenos-socium-teams-done-differently-c92b8971",
-    "erp-project-manager-odoo-smart-technology-solutions-b28900fb",
-    "vas-geidea-da3ffd25",
-    "scrum-master-arcsen-f8207bf1",
-    "project-manager-kingdom-linen-86b072c5",
-    "product-manager-nawy-real-estate-bfa81a8e",
-    "operational-excellence-project-manager-groupe-atlantic-dd21b440",
-    "vodafone-a75de6bf",
-    "senior-ai-product-manager-ssc-095d4147",
-    "product-owner-hr-attendance-workforce-management-confidentia-cd3ce792",
-    "product-owner-data-engagement-ssc-4aa37d05",
-    "business-analyst-daf-for-digital-solutions-b14c21ee",
-    "antal-international-ba3a275f",
-    "senior-product-owner-banking-xenon7-2d9aa27d",
-    "landfill-closure-project-manager-engineering-tasks-group-ent-664e8ef7",
-    "project-manager-confidential-11aca7b5",
-    "software-project-manager-confidential-e35f061b",
-    "otc-soficopharm-38ba73fb",
-    "vois-vodafone-31359e77",
-    "vbu-vodafone-ab1cc9c3",
-    "eva-pharma-e2e050c0",
-    "group-product-manager-animal-health-1abb5a03",
-    "senior-product-manager-dsquares-e7cf9c06",
-    "project-manager-construction-linah-group-e00658cc",
-    "tech-product-owner-remote-3-months-octopus-by-rtg-robusta-83d49457",
-    "scrum-master-remote-3-months-octopus-by-rtg-robusta-eefb0def",
-    "product-manager-prepit-dsquares-4f9991ca",
-    "connect-money-6badcacc",
-    "robusta-studio-ed091636",
-    "henkel-385aa625",
-    "efg-holding-ce643eaf",
-    "capgemini-998a2072",
-    "senior-business-analyst-flairstech-c1eac77d",
-    "senior-product-manager-routing-indrive-1ed69219",
-    "bosta-f07060a3",
-    "vodafone-87c16054",
-    "sigma-pharmaceutical-group-d7cdc54f",
-    "trianglz-llc-054b065f",
-    "2p-perfect-presentation-bbb4d471",
-    "product-manager-eva-pharma-0280933c",
-    "business-analyst-salesforce-delivery-arcsen-1d52cd55",
-    "pmo-vois-vodafone-41582d0b",
-    "senior-product-owner-the-hr-game-49bf17f4",
-    "project-manager-residential-projects-class-2009-2010-company-b08e30e9",
-    "vois-vois-b65a6b74",
-    "product-owner-data-engagement-ssc-hr-solutions-030977bb",
-    "vodafone-49a53d34",
-    "project-manager-design-arhitecht-background-company-d9452454",
-    "scrum-master-eon-technology-f11d3c20",
-    "assistant-product-manager-ruminant-line-animal-health-853cfba9",
-    "sr-software-project-manager-ssc-hr-solutions-2d62afca",
-    "product-manager-uae-cairo-based-limitless-naturals-92c204fa",
-    "pmo-sme-dxc-technology-299d1ed4",
-    "project-manager-project-engineer-advansys-6558aed7",
-    "yo-ai-labs-83f8cb4a",
-    "vodafone-914b9a8f",
-    "product-manager-geely-abou-ghaly-motors-b2fd79f4",
-    "sap-project-manager-solution-architect-8-month-m-ller-s-solu-c17573af",
-    "senior-project-coordinator-egypt-education-platform-a65352e8",
-    "salesforce-capgemini-6dbc53e2",
-    "alexandria-for-programming-8f14eebc",
-    "construction-project-manager-eva-pharma-aaa268f3",
-    "technical-product-manager-global-remote-tjm-labs-51df2d75",
-    "product-owner-company-00908008",
-    "senior-business-analyst-3-4-months-contract-remote-octopus-b-e349b354",
-    "design-project-manager-ssc-hr-solutions-f63b3f6b",
-    "product-owner-mid-level-senior-lending-sarmad-b3f731fc",
-    "business-intelligence-analyst-commercial-oil-gas-industrial--6b366b4e",
-    "armanious-foundation-project-manager-eva-pharma-0198cb40",
-    "senior-product-manager-monitoring-research-lucidya-3d964257",
-    "senior-scrum-master-company-0d31ab99",
-    "product-manager-on-site-full-time-octopus-by-rtg-robusta-5d6c006e",
-    "senior-business-analyst-advansys-837e19d2",
-    "servicenow-business-analyst-m-ller-s-solutions-99c86b54",
-    "scrum-master-sarmad-76a54ce5"
-  ],
+  "carried": [],
   "archived": [
     {
-      "id": "senior-product-manager-shopfully-senior-product-manager-103590",
-      "reason": "dedup duplicate of https://www.arbeitnow.fr/jobs/companies/shopfully/senior-product-manager-353015 (title_company)"
+      "id": "senior-product-manager-shopfully-senior-product-manager-353015",
+      "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-insurance-product-manager-uk-market-lemonade-170169",
-      "reason": "jobicy status endpoint: closed"
+      "id": "senior-project-manager-internal-medicine-jobgether-senior-project-manager-internal-medicin",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "senior-it-project-manager-it-business-analyst-coopers-group--senior-it-project-manager-it-",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "servicenow-not-stated-7aeed611",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ux-ui-design-jobgether-senior-ux-ui-design-germany-212028",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-odoo-project-manager-odootec-cba29336",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-fame-for-trading-and-contracting-co-d821f567",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-coordinator-itsc-b78f6f1c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-ffa95f94",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-d7fa528e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-cdc23c67",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-ca12b61d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-b93d0f45",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-9e4d92b8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-7732b089",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-307f9407",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-28777698",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "not-stated-09bbbd31",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-technical-project-manager-helmets-integrated-projects-e597208d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-product-manager-m-w-d-digitale-ki-l-sungen-llm-lmm-st-junior-product-manager-digita",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "eskadenia-not-stated-82cfeae6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "erpnext-not-stated-f52980d8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "erp-not-stated-2c376463",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "staff-technical-program-manager-f-m-d-orbem-staff-technical-program-manager-munich-242271",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-technical-project-manager-databricks-client-projects--senior-technical-project-mana",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "technical-office-project-manager-confidential-22f16fe7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sr-staff-product-manager-cloud-edb-d52c31a5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sport-saas-product-manager-amasi-8343682a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-system-and-bsuiness-analyst-product-owner-exab-72d18e14",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-project-manager-zscaler-academy-zscaler-ee8a9b2b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-project-manager-adi-real-estate-investments-9cc0735e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-yubico-85a52904",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-paper-io-2-voodoo-53d9e74f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-m-f-d-alphapet-ventures-gmbh-c749ec2b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-fixed-solutions-363a1a63",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-ad-tech-newsweek-f37e6a18",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-lead-product-manager-h-f-hubvisory-c004c309",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-financial-and-business-analyst-riseup-endemag-for-adm-6517ee6a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-digital-project-manager-latam-fueled-f06f5e19",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-business-process-analyst-tamweely-bf36823b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "r-d-project-manager-groupe-atlantic-4446113d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-btl-marketing-activations-care-direct-8d30460b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-architectural-engineer-fantasia-resort-tbk-d-b8fed2dc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-paper-io-2-voodoo-8f9f4a85",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-community-strategy-binance-8099be7c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-animal-health-dakahlia-group-d47daf02",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-administration-governance-supabase-be509ed6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "principal-product-manager-personalization-spotify-8946ed6a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "principal-product-manager-format-foundations-spotify-e228cb66",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "kyb-product-manager-binance-3673c8ad",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "creative-project-manager-rocket-money-05ba7467",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "clinical-product-specialist-aesthetic-equipment-dna-nexus-di-14ccff89",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-intelligence-developer-tp-995eb305",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-siira-eeda01fc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "associate-product-manager-pharco-corporation-b51c7623",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-project-manager-el-gouna-orascom-development-egypt-d63f39e3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "agile-product-delivery-lead-brainsstem-for-training-and-deve-b8004540",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "staff-product-manager-firefox-enterprise-mozilla-717dc6c8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-smart-metering-steering-m-f-d-1komma5-e095e3f1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-billing-engine-platforms-monetization-0591ae3e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-business-analyst-electrolux-group-be4170c5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-ubuntu-embedded-systems-canonical-08972d24",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-naguib-selim-32fc6538",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-elevators-company-312e4df4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-auth-supabase-d97ed3bc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "junior-project-manager-canonical-8d6773d7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "deloitte-innovation-hub-pharma-manufacturing-technology-busi-6a6ad514",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "technical-project-manager-tatweer-petroleum-ddc4e667",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sr-product-manager-core-experience-prosper-02afe61a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-technical-product-manager-cloud-focus-consulting-llc-59fe4ade",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-professional-services-project-manager-paris-gitlab-7030d82d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-prepaid-cards-tremendous-3d2e08e1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-large-medical-group-cairo-al01-pillars-consulta-cc4ca45f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-tatweer-petroleum-bfe94840",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-technical-project-manager-lenovo-f5d42df9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-tsk-593a16c7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "etic-scrum-master-graduate-program-german-speaker-pwc-1e3c054c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "etic-project-manager-senior-manager-pwc-da2cdd8a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-tsk-a99ac7c8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-project-manager-snc-lavalin-fayez-engineering-49796aec",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-technical-project-manager-project-manager-2a364332",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-project-manager-8e562480",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-j-t-express-egypt-2746fa7b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-owner-geidea-ae83e6c6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-finergi-optasia-b53da144",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "data-product-owner-senior-lead-vodafone-79ec841d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-product-manager-vision-cosmetics-d1d9cb2f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-scrum-master-al-ahly-momkn-4a228a1a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-cybersecurity-remote-cognna-e1fc0117",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-areeb-89099059",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-al-ahly-momkn-8b674fd7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-dawam-e8b32841",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "rolling-stock-assistant-project-manager-hyundai-rotem-d4d518b0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-networking-ingram-micro-1f756b2c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-al-ahly-momkn-541df8e7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "payments-business-analyst-tph-dxc-technology-8728a083",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "innovation-product-manager-al-ahly-momkn-08b25c54",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-mts-it-74c1fe3e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-dawam-9a787ffe",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-amazon-mena-amazon-cc686a3b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "technical-project-manager-seo-carazo-enterprise-sl-9b408615",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-owner-vois-vois-610ce5cd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-civil-works-confidential-050b2dfe",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-atlas-copco-group-15c3bbaf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-project-manager-hyundai-rotem-ece41026",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vision-cosmetics-fecf84f0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-new-products-development-eva-pharma-290e74d9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "technical-project-manager-konan-doxter-synapse-analytics-a0ee2daa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "speedaf-egypt-b21cff56",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "site-project-manager-khatib-alami-24ff23e4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "rbu-africa-nissan-372146d8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-coordinator-arias-egypt-bddbac51",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-khazna-bd2ccac8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "geidea-99f39368",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "bayzat-165fb665",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-project-manager-atkinsr-alis-f25c816b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "2p-perfect-presentation-460bd4df",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-product-engineer-egypt-bask-health-ed19a5fd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "rbu-nissan-a154664a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "bayzat-e9a5dc78",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "software-project-manager-dsquares-59164a51",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-business-analyst-qnbeyond-plus-7607d177",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-intern-moneyfellows-93389cea",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-delivery-manager-company-7662734e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "saas-product-manager-qureos-d99b4ddf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ingram-micro-e0edc423",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "bask-health-4cdd1c1e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "saas-product-manager-nexus-analytica-70a2febc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-company-f50053ad",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-specialist-groovy-medical-spa-0026619f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-comscope-zebra-ingram-micro-5c3e2342",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "it-product-owner-speedaf-egypt-e0a932f8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "ingram-micro-367d9772",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "eva-pharma-d5fa0f55",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-gmc-dc3f90d6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-banking-sector-valleysoft-7bbc319c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "finergi-optasia-e8760794",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "software-project-manager-company-b34551bd",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "saas-qureos-c467124a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-digital-business-solutions-yzh-0a285b49",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-owner-easykash-ded9971e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "fekra-technologies-5eefc8ef",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "etic-business-analyst-manager-german-speaker-only-pwc-egypt--a8cc18d9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "software-sr-project-manager-sumerge-131692ea",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-dkt-egypt-a6c51089",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-business-analyst-si-ware-systems-ef35e55f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-ritzy-developments-90065172",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-coordinator-thrive-for-restaurant-management-dc1f9415",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "geidea-c0ce7da7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-wego-pte-ltd-9590795d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-amazon-mena-souq-com-for-e-commerce-llc-64dc1257",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "amazon-0b6f2021",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vbu-vodafone-28c7f420",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sd-wan-product-manager-senior-orange-b7109001",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "khazna-e20b67a4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-product-owner-limitlesscode-b3762584",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vodafone-e8c2644e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-owner-vois-vodafone-59b51072",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-lead-vodafone-qatar-db13b5f2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-lead-vodafone-3c6c3cb6",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-specialist-medical-devices-target-for-medical-equipm-3c9b1306",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-hayah-laboratories-30c8ac33",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "pioneer-pharm-a42ae821",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "etic-scrum-master-pwc-38bd829d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "architect-project-manager-engineer-confidential-59ed5ec5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-software-project-manager-arcsen-6ec58161",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-lead-vodafone-egypt-4f8f886e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vois-vois-0b70c750",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vodafone-f341a21c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "mid-senior-project-manager-hybrid-rtg-robusta-6e71b644",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-the-hr-game-d6643e8f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-company-fc45f5cc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "temenos-socium-teams-done-differently-c92b8971",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "erp-project-manager-odoo-smart-technology-solutions-b28900fb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vas-geidea-da3ffd25",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-arcsen-f8207bf1",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-kingdom-linen-86b072c5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-nawy-real-estate-bfa81a8e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "operational-excellence-project-manager-groupe-atlantic-dd21b440",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vodafone-a75de6bf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-ai-product-manager-ssc-095d4147",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-owner-hr-attendance-workforce-management-confidentia-cd3ce792",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-owner-data-engagement-ssc-4aa37d05",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-daf-for-digital-solutions-b14c21ee",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "antal-international-ba3a275f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-owner-banking-xenon7-2d9aa27d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "landfill-closure-project-manager-engineering-tasks-group-ent-664e8ef7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-confidential-11aca7b5",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "software-project-manager-confidential-e35f061b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "otc-soficopharm-38ba73fb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vois-vodafone-31359e77",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vbu-vodafone-ab1cc9c3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "eva-pharma-e2e050c0",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "group-product-manager-animal-health-1abb5a03",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-dsquares-e7cf9c06",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-construction-linah-group-e00658cc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "tech-product-owner-remote-3-months-octopus-by-rtg-robusta-83d49457",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-remote-3-months-octopus-by-rtg-robusta-eefb0def",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-prepit-dsquares-4f9991ca",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "connect-money-6badcacc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "robusta-studio-ed091636",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "henkel-385aa625",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "efg-holding-ce643eaf",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "capgemini-998a2072",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-business-analyst-flairstech-c1eac77d",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-routing-indrive-1ed69219",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "bosta-f07060a3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vodafone-87c16054",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sigma-pharmaceutical-group-d7cdc54f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "trianglz-llc-054b065f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "2p-perfect-presentation-bbb4d471",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-eva-pharma-0280933c",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-analyst-salesforce-delivery-arcsen-1d52cd55",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "pmo-vois-vodafone-41582d0b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-owner-the-hr-game-49bf17f4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-residential-projects-class-2009-2010-company-b08e30e9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vois-vois-b65a6b74",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-owner-data-engagement-ssc-hr-solutions-030977bb",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vodafone-49a53d34",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-design-arhitecht-background-company-d9452454",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-eon-technology-f11d3c20",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "assistant-product-manager-ruminant-line-animal-health-853cfba9",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sr-software-project-manager-ssc-hr-solutions-2d62afca",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-uae-cairo-based-limitless-naturals-92c204fa",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "pmo-sme-dxc-technology-299d1ed4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "project-manager-project-engineer-advansys-6558aed7",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "yo-ai-labs-83f8cb4a",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "vodafone-914b9a8f",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-geely-abou-ghaly-motors-b2fd79f4",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "sap-project-manager-solution-architect-8-month-m-ller-s-solu-c17573af",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-project-coordinator-egypt-education-platform-a65352e8",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "salesforce-capgemini-6dbc53e2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "alexandria-for-programming-8f14eebc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "construction-project-manager-eva-pharma-aaa268f3",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "technical-product-manager-global-remote-tjm-labs-51df2d75",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-owner-company-00908008",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-business-analyst-3-4-months-contract-remote-octopus-b-e349b354",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "design-project-manager-ssc-hr-solutions-f63b3f6b",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-owner-mid-level-senior-lending-sarmad-b3f731fc",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "business-intelligence-analyst-commercial-oil-gas-industrial--6b366b4e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "armanious-foundation-project-manager-eva-pharma-0198cb40",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-monitoring-research-lucidya-3d964257",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-scrum-master-company-0d31ab99",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-on-site-full-time-octopus-by-rtg-robusta-5d6c006e",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-business-analyst-advansys-837e19d2",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "servicenow-business-analyst-m-ller-s-solutions-99c86b54",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "scrum-master-sarmad-76a54ce5",
+      "reason": "absent from fresh fetch and verification stale"
     }
   ],
   "excluded": [
     {
-      "id": "associate-medical-project-manager-in-f-r-online-fortbildunge-associate-medical-project-man",
+      "id": "sales-business-analyst-cision-170396",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "project-manager-digital-m-w-d-brandung-gmbh-project-manager-digital-berlin-456201",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "software-project-manager-warehouse-management-swisspeak-part-software-project-manager-ware",
+      "id": "product-manager-tee-m-w-d-rohwaren-internationale-einkauf-in-product-manager-tee-rohwaren-",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 1,
+  "prev_jobicy_status_checked": 5,
   "counts": {
     "publishable": 300,
-    "prev": 297,
-    "fresh": 65,
-    "carried": 241,
-    "archived": 2,
-    "excluded": 3
+    "prev": 300,
+    "fresh": 75,
+    "carried": 0,
+    "archived": 247,
+    "excluded": 2
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 159,
-      "fresh_success": 22
+      "eligible": 182,
+      "fresh_success": 28
     }
   },
   "publication_gate": {
@@ -303,8 +1037,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 381,
-      "arbeitnow": 865
+      "jobicy": 388,
+      "arbeitnow": 838
     }
   },
   "build_sha256_16": null,
@@ -313,7 +1047,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 39,
+    "eligible": 38,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -323,31 +1057,45 @@
     "passed": true,
     "breaches": [],
     "final": 300,
-    "prev": 297
+    "prev": 300
   },
   "egypt": {
     "status": "ok",
     "reason": null,
     "seed_rows": 249,
-    "folded": 2,
-    "skipped_duplicate": 241,
+    "folded": 240,
+    "skipped_duplicate": 3,
     "skipped_invalid": 0,
     "site": "bapm",
     "source_counts": {
-      "Jobicy": 2
+      "Wuzzuf": 43,
+      "Jobicy": 21,
+      "Tanqeeb/Naukri Gulf": 2,
+      "Arbeitnow": 4,
+      "Tanqeeb/بيت.كوم": 5,
+      "Tanqeeb": 8,
+      "Tanqeeb/لينكدإن": 5,
+      "LinkedIn": 20,
+      "وظف.كوم": 2,
+      "لينكدإن": 25,
+      "بيت.كوم": 6,
+      "فاوند إت الخليج": 4,
+      "Naukri Gulf": 16,
+      "Workable": 49,
+      "Bayt": 30
     },
     "removed_duplicate_urls": 0,
     "pruned_irrelevant": 0,
     "skipped_irrelevant": 6,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 137,
+      "Full-time": 145,
       "Part-time": 0,
-      "Contract": 10,
+      "Contract": 9,
       "Internship": 1,
       "Not stated": 160
     },
-    "capped_global": 8,
+    "capped_global": 15,
     "capped_total": 0
   }
 }
