@@ -1,19 +1,31 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-23T15:39:32.637110+00:00",
+  "run_at": "2026-12-24T15:35:27.010499+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 72,
+    "jobicy_status_endpoint": 73,
     "bounded_content_check": 5
   },
   "carried": [],
   "archived": [
     {
-      "id": "ux-ui-designer-m-w-d-e-commerce-cro-sectionheroes-ux-ui-designer-e-commerce-cro-berlin-956",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "product-manager-international-energy-retail-m-f-d-1komma5-product-manager-international-en",
+      "reason": "carried verification older than 0d"
     },
     {
       "id": "servicenow-not-stated-7aeed611",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-technical-project-manager-electronics-systems-m-f-d-q-senior-technical-project-mana",
+      "reason": "dedup duplicate of https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-technical-project-manager-electronics-systems-gilching-217274 (title_company)"
+    },
+    {
+      "id": "senior-product-manager-m-f-d-hilobyaktiia-remote-senior-product-manager-france-111767",
+      "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "senior-product-manager-all-genders-core-parking-platform-wem-senior-product-manager-all-ge",
       "reason": "absent from fresh fetch and verification stale"
     },
     {
@@ -21,8 +33,8 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "projektmanager-in-business-analyst-w-d-m-webuildai-gmbh-projektmanagerin-business-analyst-",
-      "reason": "absent from fresh fetch and verification stale"
+      "id": "senior-insurance-product-manager-property-lemonade-170733",
+      "reason": "jobicy status endpoint: closed"
     },
     {
       "id": "project-manager-fame-for-trading-and-contracting-co-d821f567",
@@ -31,6 +43,10 @@
     {
       "id": "project-coordinator-itsc-b78f6f1c",
       "reason": "absent from fresh fetch and verification stale"
+    },
+    {
+      "id": "product-manager-m-f-d-air-land-sea-quantum-systems-gmbh-product-manager-air-land-sea-gilch",
+      "reason": "dedup duplicate of https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/product-manager-air-land-sea-gilching-466474 (title_company)"
     },
     {
       "id": "not-stated-ffa95f94",
@@ -89,11 +105,7 @@
       "reason": "absent from fresh fetch and verification stale"
     },
     {
-      "id": "ai-coach-product-owner-generative-ki-w-m-d-right-search-ai-coach-product-owner-generative-",
-      "reason": "absent from fresh fetch and verification stale"
-    },
-    {
-      "id": "product-manager-data-ai-freshpaint-163491",
+      "id": "product-strategy-development-lead-new-verticals-clipboard-170335",
       "reason": "jobicy status endpoint: closed"
     },
     {
@@ -987,32 +999,32 @@
   ],
   "excluded": [
     {
+      "id": "staff-product-manager-billing-identity-marketplace-deepgram-171029",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "senior-product-manager-ads-platform-life360-170718",
       "reason": "relevance_duties_unconfirmed"
     },
     {
       "id": "sales-business-analyst-cision-170396",
       "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "it-service-project-manager-m-w-d-h-g-hansen-gieraths-edv-ver-it-service-project-manager-bo",
-      "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 5,
+  "prev_jobicy_status_checked": 3,
   "counts": {
     "publishable": 300,
     "prev": 300,
-    "fresh": 77,
+    "fresh": 78,
     "carried": 0,
-    "archived": 244,
+    "archived": 247,
     "excluded": 3
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 144,
-      "fresh_success": 25
+      "eligible": 155,
+      "fresh_success": 22
     }
   },
   "publication_gate": {
@@ -1029,8 +1041,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 386,
-      "arbeitnow": 871
+      "jobicy": 382,
+      "arbeitnow": 886
     }
   },
   "build_sha256_16": null,
@@ -1081,13 +1093,13 @@
     "skipped_irrelevant": 6,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 149,
+      "Full-time": 151,
       "Part-time": 0,
-      "Contract": 9,
+      "Contract": 7,
       "Internship": 1,
-      "Not stated": 158
+      "Not stated": 159
     },
-    "capped_global": 17,
+    "capped_global": 18,
     "capped_total": 0
   }
 }
