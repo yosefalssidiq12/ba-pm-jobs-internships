@@ -1,31 +1,43 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-26T14:48:20.569897+00:00",
+  "run_at": "2026-12-27T15:14:04.143623+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 79,
-    "bounded_content_check": 11
+    "jobicy_status_endpoint": 87,
+    "bounded_content_check": 13
   },
   "carried": [],
   "archived": [
     {
-      "id": "endear-product-manager-eleve-talent-remote-endear-product-manager-222971",
+      "id": "senior-project-manager-intralogistics-and-robotics-nomagic-remote-senior-project-manager-i",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "junior-ux-ui-designer-m-w-d-abrio-gmbh-junior-ux-ui-designer-frankfurt-84620",
+      "id": "supply-chain-co-founder-head-of-product-100-remote-m-f-d-ewo-supply-chain-co-founder-head-",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "infrastructure-program-manager-proxima-fusion-gmbh-infrastructure-program-manager-munich-3",
+      "id": "mobility-co-founder-head-of-product-100-remote-m-f-d-ewor-mobility-co-founder-head-of-prod",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "praktikum-go-to-market-strategy-product-strategy-x-f-m-docto-praktikum-go-to-market-strate",
+      "id": "project-manager-data-science-integrations-constructor-project-manager-data-science-integra",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "senior-product-manager-agent-tools-constructor-senior-product-manager-agent-tools-munich-3",
+      "id": "technical-product-lead-f-m-d-adjoe-technical-product-lead-hamburg-477667",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "head-of-product-sap-f-m-d-qorelo-head-of-product-sap-berlin-91297",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "staff-product-designer-web-foundations-intercom-staff-product-designer-web-foundations-ber",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "project-manager-emea-production-lilt-production-remote-project-manager-emea-production-409",
       "reason": "carried verification older than 0d"
     },
     {
@@ -991,6 +1003,10 @@
   ],
   "excluded": [
     {
+      "id": "technical-program-manager-data-centers-nebius-171966",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "onboarding-project-manager-acute-care-regard-171595",
       "reason": "relevance_duties_unconfirmed"
     },
@@ -999,28 +1015,28 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "senior-product-manager-ads-platform-life360-170718",
+      "id": "sales-business-analyst-cision-170396",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "sales-business-analyst-cision-170396",
+      "id": "head-of-product-engineering-secfix-head-of-product-engineering-munich-58472",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 1,
+  "prev_jobicy_status_checked": 6,
   "counts": {
     "publishable": 300,
     "prev": 300,
-    "fresh": 90,
+    "fresh": 100,
     "carried": 0,
-    "archived": 245,
-    "excluded": 4
+    "archived": 248,
+    "excluded": 5
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 164,
-      "fresh_success": 20
+      "eligible": 139,
+      "fresh_success": 23
     }
   },
   "publication_gate": {
@@ -1037,8 +1053,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 386,
-      "arbeitnow": 873
+      "jobicy": 396,
+      "arbeitnow": 876
     }
   },
   "build_sha256_16": null,
@@ -1047,7 +1063,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 30,
+    "eligible": 34,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -1089,13 +1105,13 @@
     "skipped_irrelevant": 6,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 153,
+      "Full-time": 164,
       "Part-time": 0,
-      "Contract": 13,
+      "Contract": 12,
       "Internship": 1,
       "Not stated": 163
     },
-    "capped_global": 30,
+    "capped_global": 40,
     "capped_total": 0
   }
 }
