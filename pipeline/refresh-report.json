@@ -1,63 +1,23 @@
 {
   "site": "bapm",
-  "run_at": "2026-12-28T18:50:19.085516+00:00",
+  "run_at": "2026-12-29T16:22:26.432484+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 89,
-    "bounded_content_check": 3
+    "jobicy_status_endpoint": 86,
+    "bounded_content_check": 6
   },
   "carried": [],
   "archived": [
     {
-      "id": "business-analyst-processes-and-data-swisspeak-partners-gmbh-business-analyst-processes-and",
+      "id": "1279-technical-project-manager-technical-lead-intetics-2-remote-1279-technical-project-man",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "business-analyst-public-sector-swisspeak-partners-gmbh-business-analyst-public-sector-bern",
+      "id": "senior-product-manager-65-80k-package-bspce-vocca-senior-product-manager-eur65-80k-package",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "business-analyst-client-data-and-onboarding-swisspeak-partne-business-analyst-client-data-",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "product-manager-cdi-paris-theodo-retailtech-theodo-product-manager-cdi-paris-theodo-retail",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "medtech-co-founder-head-of-product-100-remote-m-f-d-ewor-medtech-co-founder-head-of-produc",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "ai-infrastructure-co-founder-head-of-product-100-remote-m-f--ai-infrastructure-co-founder-",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "ai-infrastructure-co-founder-head-of-product-100-remote-m-f--ai-infrastructure-co-founder--04750e",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "ai-infrastructure-co-founder-head-of-product-100-remote-m-f--ai-infrastructure-co-founder--24ba8b",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "product-designer-360learning-remote-product-designer-10960",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "head-of-project-management-m-w-d-rotzinger-group-head-of-project-management-altendorf-1593",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "product-manager-auto-gestalt-product-manager-berlin-351333",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "product-manager-mission-payload-land-m-f-d-quantum-systems-g-product-manager-mission-paylo",
-      "reason": "carried verification older than 0d"
-    },
-    {
-      "id": "product-manager-autonomous-trucking-m-f-d-quantum-systems-gm-product-manager-autonomous-tr",
+      "id": "pricing-engine-product-manager-akur8-pricing-engine-product-manager-paris-47129",
       "reason": "carried verification older than 0d"
     },
     {
@@ -1031,28 +991,40 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
+      "id": "sr-product-manager-senior-living-pointclickcare-168356",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "ai-product-manager-agents-orchestration-1mind-172709",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
       "id": "partner-program-manager-twilio-172494",
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "sales-business-analyst-cision-170396",
+      "id": "business-analyst-insurance-domain-rgi-s-p-a-business-analyst-insurance-domain-nuremberg-20",
+      "reason": "relevance_duties_unconfirmed"
+    },
+    {
+      "id": "staff-product-manager-agentic-experience-photoroom-staff-product-manager-agentic-experienc",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 2,
+  "prev_jobicy_status_checked": 5,
   "counts": {
     "publishable": 300,
     "prev": 300,
     "fresh": 92,
     "carried": 0,
-    "archived": 253,
-    "excluded": 4
+    "archived": 243,
+    "excluded": 7
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 145,
-      "fresh_success": 24
+      "eligible": 146,
+      "fresh_success": 25
     }
   },
   "publication_gate": {
@@ -1069,7 +1041,7 @@
       ]
     },
     "source_counts": {
-      "jobicy": 400,
+      "jobicy": 394,
       "arbeitnow": 873
     }
   },
@@ -1079,7 +1051,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 33,
+    "eligible": 32,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -1121,11 +1093,11 @@
     "skipped_irrelevant": 6,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 161,
+      "Full-time": 162,
       "Part-time": 0,
-      "Contract": 12,
+      "Contract": 9,
       "Internship": 1,
-      "Not stated": 158
+      "Not stated": 160
     },
     "capped_global": 32,
     "capped_total": 0
