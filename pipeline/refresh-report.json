@@ -1,19 +1,23 @@
 {
   "site": "bapm",
-  "run_at": "2027-01-01T16:30:36.082430+00:00",
+  "run_at": "2027-01-02T15:14:12.801360+00:00",
   "dry_run": false,
   "fresh_verified": {
-    "jobicy_status_endpoint": 78,
-    "bounded_content_check": 3
+    "jobicy_status_endpoint": 84,
+    "bounded_content_check": 8
   },
   "carried": [],
   "archived": [
     {
-      "id": "product-manager-m-w-d-hellotess-everfield-product-manager-hellotess-munich-418725",
+      "id": "senior-product-designer-m-w-d-ndi-neue-deutsche-infrastruktu-senior-product-designer-berli",
       "reason": "carried verification older than 0d"
     },
     {
-      "id": "head-of-product-management-f-m-x-german-speaking-patronus-head-of-product-management-germa",
+      "id": "product-manager-agent-platform-0g-remote-product-manager-agent-platform-88618",
+      "reason": "carried verification older than 0d"
+    },
+    {
+      "id": "technical-product-manager-d-f-m-people-intelligence-apps-tax-technical-product-manager-peo",
       "reason": "carried verification older than 0d"
     },
     {
@@ -983,7 +987,7 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "onboarding-project-manager-acute-care-regard-171595",
+      "id": "svp-product-management-data-products-strategy-pointclickcare-174425",
       "reason": "relevance_duties_unconfirmed"
     },
     {
@@ -1003,28 +1007,24 @@
       "reason": "relevance_duties_unconfirmed"
     },
     {
-      "id": "ai-product-manager-agents-orchestration-1mind-172709",
-      "reason": "relevance_duties_unconfirmed"
-    },
-    {
-      "id": "partner-program-manager-twilio-172494",
+      "id": "ux-ui-designer-in-mit-shopify-fokus-all-genders-createsome-c-ux-ui-designerin-mit-shopify-",
       "reason": "relevance_duties_unconfirmed"
     }
   ],
   "errors": [],
-  "prev_jobicy_status_checked": 14,
+  "prev_jobicy_status_checked": 16,
   "counts": {
-    "publishable": 300,
+    "publishable": 298,
     "prev": 300,
-    "fresh": 81,
+    "fresh": 92,
     "carried": 0,
-    "archived": 242,
-    "excluded": 8
+    "archived": 243,
+    "excluded": 7
   },
   "fresh_verified_by_source": {
     "arbeitnow": {
-      "eligible": 181,
-      "fresh_success": 18
+      "eligible": 163,
+      "fresh_success": 15
     }
   },
   "publication_gate": {
@@ -1041,8 +1041,8 @@
       ]
     },
     "source_counts": {
-      "jobicy": 391,
-      "arbeitnow": 875
+      "jobicy": 395,
+      "arbeitnow": 881
     }
   },
   "build_sha256_16": null,
@@ -1051,7 +1051,7 @@
     "reason": null,
     "requests": null,
     "unique": null,
-    "eligible": 60,
+    "eligible": 59,
     "promoted": 0,
     "folded": 0,
     "dropped": 0,
@@ -1060,20 +1060,20 @@
   "publication_gate_postfold": {
     "passed": true,
     "breaches": [],
-    "final": 300,
+    "final": 298,
     "prev": 300
   },
   "egypt": {
     "status": "ok",
     "reason": null,
     "seed_rows": 249,
-    "folded": 240,
-    "skipped_duplicate": 3,
+    "folded": 239,
+    "skipped_duplicate": 4,
     "skipped_invalid": 0,
     "site": "bapm",
     "source_counts": {
       "Wuzzuf": 43,
-      "Jobicy": 21,
+      "Jobicy": 20,
       "Tanqeeb/Naukri Gulf": 2,
       "Arbeitnow": 4,
       "Tanqeeb/بيت.كوم": 5,
@@ -1093,13 +1093,13 @@
     "skipped_irrelevant": 6,
     "internships_added": 0,
     "type_counts": {
-      "Full-time": 155,
+      "Full-time": 162,
       "Part-time": 0,
       "Contract": 7,
-      "Internship": 1,
-      "Not stated": 158
+      "Internship": 2,
+      "Not stated": 160
     },
-    "capped_global": 21,
+    "capped_global": 33,
     "capped_total": 0
   }
 }
